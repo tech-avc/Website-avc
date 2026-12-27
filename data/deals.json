@@ -2,6 +2,107 @@
   "schema": 1,
   "deals": [
     {
+      "id": "tradomate-2026-12-26",
+      "date": "2026-12-26",
+      "startup": "Tradomate",
+      "website": "",
+      "sector": "Financial Services",
+      "industry": "Fintech stockbroking platform",
+      "stage": "Seed",
+      "amount": "$2.5 Mn",
+      "amount_inr_cr": 22.0,
+      "investors": [
+        "Roots Ventures",
+        "Antler",
+        "Aashish Sommaiyaa",
+        "Akshaye Widhani",
+        "Susmit Patodia",
+        "Nikhil Shettar",
+        "Jasmine Sarupria"
+      ],
+      "lead_investor": "Roots Ventures",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "Entrackr",
+      "source_url": "https://entrackr.com/snippets/roots-ventures-leads-25-mn-seed-round-in-fintech-startup-tradomate-12950497",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/snippets/roots-ventures-leads-25-mn-seed-round-in-fintech-startup-tradomate-12950497"
+        },
+        {
+          "name": "Entrackr",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZzFxeEtSZU8xbkprcGQ3TmxaczFBMjlzclhKV3JMZU50cUNtOU5MSkxvbnFRVnE0M3F5R0RmMUJXaUVHVDV5dDRpNm54aXVTT2xPOExtZXNJbkpYUFpVRjlLNUtfSWd4dGhoaFZGSlRBUnktWkcyMldWUmZTdXRQNjdqMFlBOEYtTU1RMXR4M1RSTkc4S0l2QktJRDVZOUJQSUstVXlOc2HSAagBQVVfeXFMUGcxcXhLUmVPMW5Ka3BkN05sWnMxQTI5c3JYSldyTGVOdHFDbTlOTEpMb25xUVZxNDNxeUdEZjFCV2lFR1Q1eXQ0aTZueGl1U09sTzhMbWVzSW5KWFBaVUY5SzVLX0lneHRoaGhWRkpUQVJ5LVpHMjJXVlJmU3V0UDY3ajBZQThGLU1NUTF0eDNUUk5HOEtJdkJLSUQ1WTlCUElLLVV5TnNh?oc=5"
+        },
+        {
+          "name": "Indian Startup News",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWllYZjhwSVB2TEdnd29YNzJiV25aVjhXUjZWYVI2RWpReXpLTzMzNHI0elhLck1LZEhlVUNmbzNyQ21McVdOaWhhdm1WZHBkY1RtaFAwQmxGSHJBR3ljOTRmWERTRUVxcmRJcnNsT2FIZFNHaThQQXRKRFM5V1EtdEowTkhkb0U4N0h3NHVnVUJNeENtYTBSX3FEVFIzaXU2MGlPam82SWltWThxcTl1YXFpQXIyMWJLQ3BhTXk3YjRfWmExVFEyVkg0ZnBvc1px0gHQAUFVX3lxTE9aWVhmOHBJUHZMR2d3b1g3MmJXblpWOFdSNlZhUjZFalF5ektPMzM0cjR6WEtyTUtkSGVVQ2ZvM3JDbUxxV05paGF2bVZkcGRjVG1oUDBCbEZIckFHeWM5NGZYRFNFRXFyZElyc2xPYUhkU0dpOFBBdEpEUzlXUS10SjBOSGRvRTg3SHc0dWdVQk14Q21hMFJfcURUUjNpdTYwaU9qbzZJaW1ZOHFxOXVhcWlBcjIxYktDcGFNeTdiNF9aYTFUUTJWSDRmcG9zWnE?oc=5"
+        },
+        {
+          "name": "Bharat Fast",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZEdjSnlrY0c4UXFkX3dHZExZVWdQVTJvSjhOR0xuWFN6Tzl5QXBUQ0dfZEY1VU55YnV5cWVUZUdBekZZMnQ1a0VsRDY0a2tjMXBZT2NCeXdTLW9HSE41ellPMHNvNXhBM09ZeVB0YkFGLUZLdDVPMnJXeXpwWTZleUVnU0tKNS13WThRR0JfUGVPRXhLUWRZdHZmWXY?oc=5"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-27"
+    },
+    {
+      "id": "olbrain-2026-12-26",
+      "date": "2026-12-26",
+      "startup": "Olbrain Labs",
+      "website": "",
+      "sector": "Deeptech",
+      "industry": "Artificial intelligence solutions",
+      "stage": "Undisclosed",
+      "amount": "₹2.74 Crore",
+      "amount_inr_cr": 2.74,
+      "investors": [],
+      "lead_investor": "",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "Sahyadri Startups",
+      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBQMjZpZDNtMHZWaVpWWWVaREFXaElGazBWYlNEYS0xVEI2VXBXRFNjZ000Mnp6Vk1lLXZGcUk0VExiY1hTNTBzMmpLMUVUTUlaVUtqTW4ybUV6MzNLM1BtdUp0cWRwVmFBODMydTVacTk5OGQ2?oc=5",
+      "sources": [
+        {
+          "name": "Sahyadri Startups",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBQMjZpZDNtMHZWaVpWWWVaREFXaElGazBWYlNEYS0xVEI2VXBXRFNjZ000Mnp6Vk1lLXZGcUk0VExiY1hTNTBzMmpLMUVUTUlaVUtqTW4ybUV6MzNLM1BtdUp0cWRwVmFBODMydTVacTk5OGQ2?oc=5"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-27"
+    },
+    {
+      "id": "meine-electric-2026-12-26",
+      "date": "2026-12-26",
+      "startup": "Meine Electric",
+      "website": "",
+      "sector": "Deeptech",
+      "industry": "Deeptech technology solutions",
+      "stage": "Grant",
+      "amount": "Rs 25 crore",
+      "amount_inr_cr": 25.0,
+      "investors": [],
+      "lead_investor": "",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "Indian Startup News",
+      "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOd1dBRjVKamxiSjVJYmg4YlF2WGFkcGtXa1U2OHNRTlBMMVdMekMzVi1iYkVqU19OLTNGSHhYZTRTYzNNQzlTV3paNDVtTFZaVDllb24wdFRCQlBCX1Q0b3N0WGUtMjNzZ1g5cHotU0U5U21LTnhjTndyVzZBeG1aYTRJdkJzMmNaRWFESDBUWjMyN0d0YjJsLU1BMlZxYWZOR2t3ZmdOY0JfN2EwV0NMMXU3XzlqUkd4UGVTVTAybENRaXMybER2MnJYcXUzSlNIUW9uZzNB0gHWAUFVX3lxTE53V0FGNUpqbGJKNUliaDhiUXZYYWRwa1drVTY4c1FOUEwxV0x6QzNWLWJiRWpTX04tM0ZIeFhlNFNjM01DOVNXelo0NW1MVlpUOWVvbjB0VEJCUEJfVDRvc3RYZS0yM3NnWDlwei1TRTlTbUtOeGNOd3JXNkF4bVphNEl2QnMyY1pFYURIMFRaMzI3R3RiMmwtTUEyVnFhZk5Ha3dmZ05jQl83YTBXQ0wxdTdfOWpSR3hQZVNVMDJsQ1FpczJsRHYyclhxdTNKU0hRb25nM0E?oc=5",
+      "sources": [
+        {
+          "name": "Indian Startup News",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOd1dBRjVKamxiSjVJYmg4YlF2WGFkcGtXa1U2OHNRTlBMMVdMekMzVi1iYkVqU19OLTNGSHhYZTRTYzNNQzlTV3paNDVtTFZaVDllb24wdFRCQlBCX1Q0b3N0WGUtMjNzZ1g5cHotU0U5U21LTnhjTndyVzZBeG1aYTRJdkJzMmNaRWFESDBUWjMyN0d0YjJsLU1BMlZxYWZOR2t3ZmdOY0JfN2EwV0NMMXU3XzlqUkd4UGVTVTAybENRaXMybER2MnJYcXUzSlNIUW9uZzNB0gHWAUFVX3lxTE53V0FGNUpqbGJKNUliaDhiUXZYYWRwa1drVTY4c1FOUEwxV0x6QzNWLWJiRWpTX04tM0ZIeFhlNFNjM01DOVNXelo0NW1MVlpUOWVvbjB0VEJCUEJfVDRvc3RYZS0yM3NnWDlwei1TRTlTbUtOeGNOd3JXNkF4bVphNEl2QnMyY1pFYURIMFRaMzI3R3RiMmwtTUEyVnFhZk5Ha3dmZ05jQl83YTBXQ0wxdTdfOWpSR3hQZVNVMDJsQ1FpczJsRHYyclhxdTNKU0hRb25nM0E?oc=5"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-27"
+    },
+    {
       "id": "c2i-semiconductors-2026-12-24",
       "date": "2026-12-24",
       "startup": "C2i Semiconductors",
@@ -95,6 +196,10 @@
         {
           "name": "YourStory",
           "url": "https://yourstory.com/2026/12/atomberg-innovation-raises-rs-8199-cr-in-series-a-funding-round"
+        },
+        {
+          "name": "Indian Startup News",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeGg0YUtIOEVaTWVvZGJGV0lRY3FKWmJONDhHc2YzLTBqQ0tPeGZOaUhTcUtRdUpxS1hzakJlQ2I0ZXBDc2VjY2Vya2dlM05NX0sxNnZYTVlyUHFyTElzb1lvbU5YYktscllnOENLSlh0Wm9JcFNRRkZNQ0FfZU5hdnJBX0pjSE1paDllLTI0eExSZnNhMkY1RzdLVjh1M1k1RlNYSVZTZmVBeVkweWtxWDdRMlF2cDdnSllIdjJsdFFOTVpPT3fSAcYBQVVfeXFMT3hoNGFLSDhFWk1lb2RiRldJUWNxSlpiTjQ4R3NmMy0wakNLT3hmTmlIU3FLUXVKcUtYc2pCZUNiNGVwQ3NlY2NlcmtnZTNOTV9LMTZ2WE1ZclBxckxJc29Zb21OWGJLbHJZZzhDS0pYdFpvSXBTUUZGTUNBX2VOYXZyQV9KY0hNaWg5ZS0yNHhMUmZzYTJGNUc3S1Y4dTNZNUZTWElWU2ZlQXlZMHlrcVg3UTJRdnA3Z0pZSHYybHRRTk1aT093?oc=5"
         }
       ],
       "check": false,
@@ -191,6 +296,14 @@
         {
           "name": "BW Disrupt",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUGwxZFhhdXJWb3JHTlh2Rmg3NG43RE5BRk56SzBIeW50UjMxaE1uY1BMemlwR3l5LW1SZ29MeXZLVVgzaFJySFNwUzE5OF9vYk90R3dGMU1hWlQ1dWVqUTlLaVZBZDd2eEZjU0JLeGxwZjVBSHVlVGZUWVAzaWlrYkI2b2pvd2Ffb21pZTYtS0dTR0pVLWp4TGx4LUxYeks5UUE?oc=5"
+        },
+        {
+          "name": "Indian Retailer",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLUpGYkdteUxUWDExdnVtVjVVV1VoWmxTd3FFa01WVHVPQjlhUzZhMklJMTR3cFNPc1lBWmZOTE5iVjNnaHdCYVNOSzdYNVY3TVBabVZmODdLMEkzWnBrSDlnNXBBcFBJMHVIMDVoeXFEZGJaS2FlR1pzQ05jcGptdlpodUtxdk9qLThPVTk1ckxLM1VBNlE?oc=5"
+        },
+        {
+          "name": "Indian Startup News",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNX3VRZU12WXRPY19iYmNaVWxvVXI5TktRdlRLelowakZqNDI1TTJfZnNTSmx3UkU5NGN1NmwxWWw3X0FyN09ZX1R0X2djZU50Mzg4NzBkSkFZVmQycVZJY3h2eEpwSnJiUjRQZGFQNk1EN3o1Nnh2Y1luSFEzdURfcEM1TXVxT0ZWWFNZSzJaQ0JzTVpFXzNGMnM4UHg0RzhjZlJaUWJybDdralJjUENybTJ0T2FoREFueWJSdzAtVnkxZ0FNdzhzYVkwc0RzUdIBzgFBVV95cUxNX3VRZU12WXRPY19iYmNaVWxvVXI5TktRdlRLelowakZqNDI1TTJfZnNTSmx3UkU5NGN1NmwxWWw3X0FyN09ZX1R0X2djZU50Mzg4NzBkSkFZVmQycVZJY3h2eEpwSnJiUjRQZGFQNk1EN3o1Nnh2Y1luSFEzdURfcEM1TXVxT0ZWWFNZSzJaQ0JzTVpFXzNGMnM4UHg0RzhjZlJaUWJybDdralJjUENybTJ0T2FoREFueWJSdzAtVnkxZ0FNdzhzYVkwc0RzUQ?oc=5"
         }
       ],
       "check": false,

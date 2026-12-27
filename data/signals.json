@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "50239dab5975",
+      "date": "2026-12-26",
+      "published": "2026-12-26T10:52:11+00:00",
+      "title": "Goa now has 881 DPIIT-recognised startups, nearly half led by women: Minister Rohan Khaunte",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeXlTeVZIa0tCWlRpVEducEVCZ05WRzduVlJQaHRPakFYNnlQNnNCaExnZGRNQUhYc0R0a3F1QWpxa0wzVG4tNTB5V09YR29scmtPd2dseFdqLWRscFdrZlNuNmtQUEdqb2NZQUJFdmJNeXpBczJHQTJNd0tOd09VUmRnZmpOeURpTmlFczZzVndHUzJrSGN2alJOMEZyelE2dFV3UGs4Qk50enhTZ0FGOTY3ckp2UQ?oc=5",
+      "source": "DPIIT National Startup Awards",
+      "publisher": "Goa Chronicle",
+      "region": "india",
+      "sectors": [],
+      "kind": "grant"
+    },
+    {
+      "id": "387811bbedb2",
+      "date": "2026-12-25",
+      "published": "2026-12-25T03:00:57+00:00",
+      "title": "IIT Guwahati’s Technology Innovation and Development Foundation Collaborates with NABARD to Establish Rs....",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPWUpKTG1ydkkzb0lTclUzOVEyQVBMUWNIYXBZVUNISW9LU3VnVk80VFgwTllRTVBIT0tsTXJiLUlIazBOTEhZY3JwNmRlLThLLUQ2OUVyT3d3MnVMelVob29RajhINENVSHdRbmh2M2lYOUljRXg3MXZzVDJDVEtrZ2s5T3lrWHB4d0hHUzZ6TzlncmdtNW5kWEIxOW0yNWpyVU03eHFTc0pyV2JWYnRET2xIN3JBOHJ0Mi1MbGlRMjlJZWh0a2wwOE5CbFR2T0d1U0pRT2VSTmJGdzAxQUtiem5wTmthcHJqa1otMXRSMklZSlAtMy01OFFuajhkYjBfWkF0azUwQjVHS0VOUElXX29KODhKN3pacEp1LdIBogJBVV95cUxPQTNjMDJ0YkhfMV80ZHNIRXpGWnNtb1pNbGpfTHJKdkJtd2MtbW5aY2RjZllUVVVOR29TcUdVMmk5ajlycW9oWFFhUV9DMTY2c2ZlY25hcjhPc2tUZVhLbE5NMW80Y2JUeDdlZzdrNTRzNWxZZEE0NGF1bGlGekFzb3l2b1V3dWRPdW45MmR3YS1GQVlLVmZSSDZhZUp0bGRQU253VDVTTWRRbGVLdGNSdnd1TzI2YTVqWl9mdWxqbWhmLVVjUmZGSDY4RlNsenljbjZNNndmM3d3MjY5Ny1yYlY4RFduTDRtczJaR054aHZwZGh1elZCX3d2VkgxRWpRZVJ0YmU1V3pMeFE5clZubWhyNmJxOGdtcDBsNXdpWXQzQQ?oc=5",
+      "source": "IIT Guwahati TIC",
+      "publisher": "NE India Broadcast",
+      "region": "india",
+      "sectors": [],
+      "kind": "incubator"
+    },
+    {
       "id": "48b50c84bcc3",
       "date": "2026-12-25",
       "published": "2026-12-24T18:30:58+00:00",
@@ -205,6 +229,18 @@
       "region": "india",
       "sectors": [],
       "kind": "grant"
+    },
+    {
+      "id": "25d5473e8f44",
+      "date": "2026-12-21",
+      "published": "2026-12-21T14:52:10+00:00",
+      "title": "SPC vs Entrepreneur First vs Antler: 2027 comparison",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBybXlzbzBkRWNmN1RLUzdweWF6Y3ZtSk93c29BVWRGY3h4LUdfVWVScl9wZndfQ1M3TW0yZUZ1cGhJYmw5NXlyTzNVMWZQa0VGUlgzUGlUUDY0M2szWmV0NTgwTHM4VGttRnN5bldHOFlIUnFpUmtr?oc=5",
+      "source": "Antler India",
+      "publisher": "Causo.ai",
+      "region": "india",
+      "sectors": [],
+      "kind": "accelerator"
     },
     {
       "id": "df029385946d",
