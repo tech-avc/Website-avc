@@ -2,6 +2,41 @@
   "schema": 1,
   "deals": [
     {
+      "id": "puchkaman-2026-12-26",
+      "date": "2026-12-26",
+      "startup": "Puchkaman",
+      "website": "",
+      "sector": "Consumer",
+      "industry": "Pani puri startup",
+      "stage": "Seed",
+      "amount": "₹1.85 Crore",
+      "amount_inr_cr": 1.85,
+      "investors": [],
+      "lead_investor": "",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "Inshorts",
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZE1HNWVpNG9UTk9tX1hoSjV4SUFmTUNJMm5ZQm5ucFh6ZjZiaTAtODVVM01tUzFaY3FmVTUzYU5XcjNET0JpWUhzUnRQQUVvbXJOZHBEanNMV3VfWFlWZm82NjhBeEllQzl1d2pfLWkzOTctQjEwd1hYQndOUkw0WEFISjRKWDlXTGMwYUhXXzVqeXFyLWk4MEQxdzNJbXhCalNYc2tvZ9IBrAFBVV95cUxNdHFOVVlINFFCeE5jNlBJdXRiM2hhVFY3UTdnUWh0dFQxQU0xMkc0ekRGU3lYYmNxbGFmdGRmY2k0UTNrbWFGTXBkUHE0ZV9ON05TX3ctN1REMzBlNWVVczFMZFA0MFpmQ0tPVWJUWDRjdHpYT2Vobmo4YUt2ZEdPRFNyY19FZEhNdnQxdUtTSzJxRTFtRlM1d3BHaDhieS0wUi1rZjItZUFrc2ZE?oc=5",
+      "sources": [
+        {
+          "name": "Inshorts",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZE1HNWVpNG9UTk9tX1hoSjV4SUFmTUNJMm5ZQm5ucFh6ZjZiaTAtODVVM01tUzFaY3FmVTUzYU5XcjNET0JpWUhzUnRQQUVvbXJOZHBEanNMV3VfWFlWZm82NjhBeEllQzl1d2pfLWkzOTctQjEwd1hYQndOUkw0WEFISjRKWDlXTGMwYUhXXzVqeXFyLWk4MEQxdzNJbXhCalNYc2tvZ9IBrAFBVV95cUxNdHFOVVlINFFCeE5jNlBJdXRiM2hhVFY3UTdnUWh0dFQxQU0xMkc0ekRGU3lYYmNxbGFmdGRmY2k0UTNrbWFGTXBkUHE0ZV9ON05TX3ctN1REMzBlNWVVczFMZFA0MFpmQ0tPVWJUWDRjdHpYT2Vobmo4YUt2ZEdPRFNyY19FZEhNdnQxdUtTSzJxRTFtRlM1d3BHaDhieS0wUi1rZjItZUFrc2ZE?oc=5"
+        },
+        {
+          "name": "PUNE PULSE",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPLV9BTmxUZHFtc0J4RWFCU2lDQVptRm9CMTFlQVVIajhvOTdmTmltbk5vYzgwWUJySGtTS0xGX0lQTEEyQjJ0QTFabVRaQnp2YUZxdlV4X0hiQTRxV3R1WTNTZHhPWXVLS0ZZYzQ1R0V5V2FueG1Zb1VZczBwaEJiWkRtTnBIc2Y1TE03VWpmOGtBMW1TU2R4OGc1Z3U2cHlCamRCRUMzMGtVOWdDTXJkWDFHR29qYmROUTNYRmJLQQ?oc=5"
+        },
+        {
+          "name": "Bharat Fast",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQM2N5ZG9EVllwU2VKWjJBY2xqRlhnanJoR3NBakx0R0NtZnNqc0kxVW1wUmlob3U1X0EyQmdkUGlJNTJUWnZMY3JaeV9aaXN4NS1OUDJTMmppUE1JeTBmdTFoWUxPalM1V2xkajY0bVpNazBfbnl3TzZkTUcyNXpOQ3VFTm4zZzlCYmQ4Nk9xZng?oc=5"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-28"
+    },
+    {
       "id": "tradomate-2026-12-26",
       "date": "2026-12-26",
       "startup": "Tradomate",
@@ -992,6 +1027,10 @@
         {
           "name": "Entrepreneur India",
           "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUkhSNW9TeGxOZFo0UEJhYmxHZW1JVEtTTTBXeFhpOEFabHFkSkZUR2ZuaGJrOXpqSmpzY0lvNmQyamZERnNMTmxqb1Z3VzFvSUlfMEh5ZFg5X1JOWWdnTXJjTzFpeUh6UlU2ZkZ5SVBYTWpMUnFnUE9qOGdpNjZ1ZGZONlRfbE93d09ZMDlSRTEwSlVvTzdVTzhYQU51cmRXWlYwR1cyT0RuZ1VlWnk2MjdaVWhRZmc4MlpwSFRXTDJ1cU5pSGd1LVRJelgydlZhY1RpSnFodVc?oc=5"
+        },
+        {
+          "name": "Indian Startup News",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQzdkTFF4UEp1TDBIV3huN0JzSXBGTmJNSmJHaWo4a1FDczRKSDVmc0ZoNm5uVGtjTUpPQ0xBdThoaUE4STdNUzZLRUZ1VEZqM3lHT3R1SGtaWmpNUHM2N1Y3T0pCUDl5dGZOZm9oYTZxVURXWm1JOHJDNERkYUJ6X0xJdk5RS2VBY3pteHpuaEhQWGNpY1VKM0R6MVVjRzNUUExsZUdrOUdmenE1ZWtoR2luTUlObG9nV1NjN3FncHM3N2vSAcMBQVVfeXFMT0M3ZExReFBKdUwwSFd4bjdCc0lwRk5iTUpiR2lqOGtRQ3M0Skg1ZnNGaDZublRrY01KT0NMQXU4aGlBOEk3TVM2S0VGdVRGajN5R090dUhrWlpqTVBzNjdWN09KQlA5eXRmTmZvaGE2cVVEV1ptSThyQzREZGFCel9MSXZOUUtlQWN6bXh6bmhIUFhjaWNVSjNEejFVY0czVFBMbGVHazlHZnpxNWVraEdpbk1JTmxvZ1dTYzdxZ3BzNzdr?oc=5"
         }
       ],
       "check": false,
@@ -1826,7 +1865,7 @@
         "Antler"
       ],
       "lead_investor": "Crane Ventures",
-      "founders": "",
+      "founders": "Prithwish Kundu",
       "valuation": "Rs 575 Cr",
       "country": "India",
       "region": "india",
@@ -1840,6 +1879,10 @@
         {
           "name": "Dailyhunt",
           "url": "https://news.google.com/rss/articles/CBMiiANBVV95cUxPc0ZhaDZQd0hncGVGRG5lNGF5T3dZY1lobnpNVDZzaHFBLTQzeVFxTWt5dkd1WEp4Y04xTmdKUXFpOWVxN0s4UWEwT0U4czlXb1JTbjl2VnJ2ZlVsaWppSGRFeVdNMm52cjdySk8zZ0p2Z3RvV1hXYndmTXpnV3NmNFNuNGZnRG5zWVZ4Mlp3bFVHWEdjRE9ISkRVODFNcmx6RnI5cjdGWU0zLXZaLUUzUUJmTHdoVHp4S2RwSDdjZjRhdWxVRXdTMmlYY0hUM09nV1FaNEZKUjBKc1hQM0M1V3dGZkNfZ0NIYm55ZVBsRHhyM1NpblU1RUVTTWZveE9VZjQ3X1RKeExXYktfbzVoNmJzR3dsZGFCdHlUX1ltTDJhU2xmNUd2aVVGakR4Vl8tRmh1b2pqN2Nvek5oTXVjN2o4NlBFRVlRbm9WVWpLaXlBclZST0FsNWsyYnJUWG0wTXJJdGpOSnBndEVKSlhrVDJhX0lEMlpwamdGMHRVcFl6OG9obWNXNg?oc=5"
+        },
+        {
+          "name": "Education Times",
+          "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQTnF3dUdSNkRpNlBzdVZSSEVUNnV1LVJid3VETHd1dGtETFJtSjdxb3ljUGZzQlgtaDdxUHFGTWRUbXo5UE1hemRnckRiX2hxaTZSTjJfZFVsMGg3RVVnbnR0NFRDZ1B4OUVYSFNtRTFWNFZXRkJscFYxeU11SmhCSl9zYXVHOVN1alZwZEo0VW11SlNueElTbkQ3TWU3TDBCY3pYajVSbjhYUENaZ3pJajdya3ljQWhNSjFKWnBZWExiRy05dHp1RWdCVHFtYXViMGFNNE5wUV9HaDBqYVZmb3gxZGFZdzkxQzU5T3ZXU1VQbTFtTXk3M0h2dVd4eDRLNWctdWY3cDdBaTN5a2VrSVNIR3RiN0lOQW0wZnNDVzZVVVdtTnBreFMyM2ZmTEHSAbQCQVVfeXFMTXpBSi1ld0MxcHEyNkdpNWVpamlRclZEY3Y4RDY2bzR5THZiWW1QZjZmbm9BdzhYZ1NrX2VCWnB1VkF5SG5nUzF5bEU4YzdTLTFVTmZReGMxSlQ0ZVpvMTg3dElIcXBWVXc4LTVPNnJRSVYyUmcyLUU3RWxVcG1kZkNHVExueEowakZ2S2YtSGxvdjdRbEM3X1VQM3NxMDVKc1N1aDhpM012VzdFb19KSWlLSUtRbDEyMERwaEVfOUNLaFJyQVdfWVhOYnhJajJ3ZTNIM2xyZEZUbF8xNWc0a29JQlBFbElEZkd1R3hhVzlheVE4OUtaektwY1VGS280R29kWG9zbm1CQ0tyUGlTQkk1QjJLTDlYTjRFRHJvSEpyeDVuMGdEOFZYcGtsSEcwRDBUVTU?oc=5"
         }
       ],
       "check": false,
@@ -2571,378 +2614,6 @@
         {
           "name": "SiliconIndia",
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaFV6M2JrQWR3ZEg0WW1CX0NQN29GQ2ZjVThfM2duNENPU3k4cUIxajFTOVFBOFhyN1IwR25IckF2RjR5TFNfX0o2ZlE0UTYtWmR6RzZFQUdUY2RRcWNsYldOcWdWRW5NVmNYcEkzdWZZZkRGa1JmY2lmTERUZXVjazlNMzVrS3p0azdnNmVVaUVJS2tnM2xLMmRQWGlWLVpoUGZQQTJqNDEzSGVSRGszOVRHbWpxbW5HUVNuMWdQaGMzOU9nSGNjekRhZmo5bWoyUFpRRW9n?oc=5"
-        }
-      ],
-      "check": false,
-      "added": "2026-12-15"
-    },
-    {
-      "id": "skillmatics-2026-12-14",
-      "date": "2026-12-14",
-      "startup": "Skillmatics",
-      "website": "",
-      "sector": "Consumer",
-      "industry": "Toys and games brand",
-      "stage": "Undisclosed",
-      "amount": "₹600 Cr",
-      "amount_inr_cr": 600.0,
-      "investors": [
-        "Premji Invest",
-        "Asiana Fund",
-        "Sofina"
-      ],
-      "lead_investor": "Premji Invest",
-      "founders": "",
-      "valuation": "",
-      "country": "India",
-      "region": "india",
-      "source": "Inc42",
-      "source_url": "https://inc42.com/buzz/toy-maker-skillmatics-raises-%e2%82%b9600-cr-from-premji-invest-sofina/",
-      "sources": [
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/toy-maker-skillmatics-raises-%e2%82%b9600-cr-from-premji-invest-sofina/"
-        },
-        {
-          "name": "Inc42",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUnNBU0NRQmFMTHdnMmo2MG9aWUtjLTBVdklPU19sTGxvQlJKS1VQbE04bHZvZzdTdWdCOUU4eDNrU2xqbGdPR1g3TnZQc2E4UTJ4cGxqVHZla2E0NElxREtFLUg2d1FVRUlKZW9NXzJ4U3BKQ3Y5RXZEeEVzQktNOG9MdjJDMHZCYkNGWUQ4Z3l5WlgzTGpxeU9R?oc=5"
-        },
-        {
-          "name": "Entrackr",
-          "url": "https://entrackr.com/news/premji-invest-leads-rs-600-cr-investment-in-skillmatics-12906797"
-        },
-        {
-          "name": "Mint Companies",
-          "url": "https://www.livemint.com/companies/news/skillmatics-raises-rs-600-crore-round-premji-invest-existing-investors-11797234944375.html"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/toys-games-brand-skillmatics-raises-rs-600-cr-funding-premji-invest"
-        },
-        {
-          "name": "SiliconIndia",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWTJnaGpIUWdzbDVycHQ3QnR0MHRJcGduQmdhUm11bGhCMUpCOW1kRkFIeXRHUmF6QkVjSlNhaHNXZ0lzQlJsREJhaDVxN1N5YUw0RDhlY0NnM3FFZ1NYdXJsazBVNHU5dlBuNENncnF3UUU0QXItSWFHNW85eXBYNi1oU1oxRXdrVWFhdFF1cUN4czNadXI2b1JQLTdFVzI1NnRKekJDcnBVNWJVLV9qOWlEeXZmSHl0OGRTQkI2ckJOU3psZzBNNUhIU2s3MVduWTNJOA?oc=5"
-        },
-        {
-          "name": "Indian Startup News",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWFItU3lTdHdaVWZaRXdYd2N6QmY4enBtOV9ua1RXWGNqaHU0X21PcHBhTFp1SjB5S3U5SW5qZjMzNGtfM0xvcjZ4aDI2eHlkYUVGcGFnR3kxN0VNVWRWYlRMbE9GbTBxNVhrckRjQkhZX1BVUy1xYV9ya2VxS29CNXlaWmlNWjZhR0ZkYVZUUFNjeFZfOFh2U2VzLXU5MUw4N21XU2R0M2w0T1JUR3NiN1pOV3pabndRcUVPSXpmSlNfRFhEaVdOc3JyamprM1B2VnMzbjFn0gHWAUFVX3lxTE9YUi1TeVN0d1pVZlpFd1h3Y3pCZjh6cG05X25rVFdYY2podTRfbU9wcGFMWnVKMHlLdTlJbmpmMzM0a18zTG9yNnhoMjZ4eWRhRUZwYWdHeTE3RU1VZFZiVExsT0ZtMHE1WGtyRGNCSFlfUFVTLXFhX3JrZXFLb0I1eVpaaU1aNmFHRmRhVlRQU2N4Vl84WHZTZXMtdTkxTDg3bVdTZHQzbDRPUlRHc2I3Wk5Xelpud1FxRU9JemZKU19EWERpV05zcnJqamszUHZWczNuMWc?oc=5"
-        }
-      ],
-      "check": false,
-      "added": "2026-12-15"
-    },
-    {
-      "id": "constl-2026-12-14",
-      "date": "2026-12-14",
-      "startup": "Constl",
-      "website": "",
-      "sector": "Deeptech",
-      "industry": "AI network infrastructure",
-      "stage": "Undisclosed",
-      "amount": "$60 Mn",
-      "amount_inr_cr": 528.0,
-      "investors": [
-        "360 ONE Asset"
-      ],
-      "lead_investor": "360 ONE Asset",
-      "founders": "",
-      "valuation": "",
-      "country": "India",
-      "region": "india",
-      "source": "Inc42",
-      "source_url": "https://inc42.com/buzz/constl-raises-60-mn-to-scale-fibre-connectivity-for-ai-data-centres/",
-      "sources": [
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/constl-raises-60-mn-to-scale-fibre-connectivity-for-ai-data-centres/"
-        },
-        {
-          "name": "Entrackr",
-          "url": "https://entrackr.com/news/constl-raises-60-mn-led-by-360-one-asset-to-expand-ai-ready-network-infrastructure-12906281"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/constl-raises-60m-in-equity-from-360-one-asset"
-        },
-        {
-          "name": "Mint Companies",
-          "url": "https://www.livemint.com/companies/constl-raises-60-million-360-one-asset-expand-ai-ready-network-data-transmission-digital-infrastructure-hubs-11797236581452.html"
-        },
-        {
-          "name": "https://ascendants.in/",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRlVneUREcXBrRTBCRlZpWUxNVnlQU0IxUU9xbjRaRC1ZU1ZJaXdsWHB2RkZnZnVZaEstWFZHZUt1b0trNHZaZkZDTVYyeDlpNDRNd0ZzNWRoS2UzSmUxRHZHbWZtOEdoQkhhY2FVc3hoN3FHTmZXOVFaNkIzRkdhcHdLYzlBZTlJcTBfTEctZjY5MS1EdS0waFFSYkJodWNfcVNLenh1TnJKQQ?oc=5"
-        },
-        {
-          "name": "Dailyhunt",
-          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOb0lGcFJGaXhwUDlyeGJEWjhvdU1GUFplbnhVQTg3S2hiOGNPMkNiM2FpZWxMVlcxRzNNTGRjR3FxU0F6M19KUXhvNTljWXV0LURFdmNoVXprREFQOUJ3cWhEY2ZxWTRYaThnS3c2Z21qYktRRmVWUXBsdkl5ZVVfZGpTSVFLZWpwM05vbEZFVzUzZVVBdlNqZVYxXzhSU3Y3ZC1ydkJjTWpjVDk5ZFhpa1BISV9oYmRHNGczTjdSd01HbVhuR3d1cmRZeUxDS0xUQWUzeldqUFAtNEJwM25uRVFiSUJjdGRhVENMMVN3VHFGLVZPMVMzUk1NbDdaYWl2RU5N?oc=5"
-        }
-      ],
-      "check": false,
-      "added": "2026-12-15"
-    },
-    {
-      "id": "nabhdrishti-aerospace-2026-12-14",
-      "date": "2026-12-14",
-      "startup": "Nabhdrishti Aerospace",
-      "website": "",
-      "sector": "Deeptech",
-      "industry": "Jet engine manufacturing",
-      "stage": "Pre-Series A",
-      "amount": "₹77 Cr",
-      "amount_inr_cr": 77.0,
-      "investors": [
-        "35North Ventures",
-        "Ronnie Screwvala",
-        "Navam Capital"
-      ],
-      "lead_investor": "35North Ventures",
-      "founders": "",
-      "valuation": "",
-      "country": "India",
-      "region": "india",
-      "source": "Inc42",
-      "source_url": "https://inc42.com/buzz/nabhdrishti-aerospace-raises-%e2%82%b977-cr-to-scale-jet-engine-manufacturing/",
-      "sources": [
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/nabhdrishti-aerospace-raises-%e2%82%b977-cr-to-scale-jet-engine-manufacturing/"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/nabhdrishti-aerospace-bags-rs-77-cr-scale-indigenous-jet-engine-manufacturing"
-        },
-        {
-          "name": "India's News.Net",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNd2hSYkVsYzdMVW0wUlBzRU9xTWZhVFh3aGd3SmFVbHJ5VGNzSFJHVGhaYlNHQVRYQVdYSVRYRThRQ3poSzVkVUh2SlZZLWtaQlFXa1drd29Ja3Utek1ETFdOMXdBSGllS3pRVUQ0VUtSNGFhWFJIZHRDVk95VDA1NkZ6cWNnc1RkYTl0bUVUNy1zNktsQjluSWs2VmZyVlE5aEVPdGVsMlhPamxDOUxOMzNxRTliaVJpMXJQcnJtRzBQaG1lR3pUNkJZU3JYN1hTUGc2REtacDM?oc=5"
-        },
-        {
-          "name": "Entrackr",
-          "url": "https://entrackr.com/news/nabhdrishti-aerospace-raises-rs-77-cr-from-35north-ronnie-screwvala-and-others-12905998"
-        },
-        {
-          "name": "BWDisrupt",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQkdTR0tFUVJvSUNSQUsyakdLSVE2bnZVVDI4YTNuRXFpejFnT2JpLVp5emNRazRvZG9HckJXcHFWYjZVLTZ1cE5WSXpxVWctTHZwQW9LNjAyYnZBdEdjOThYTVdMR201cHI3LTNsVHZHSEFZWWFzY0lzM0tzckFDeTRPM3VxYmJ0TTVTUi10TllJcVlZOWpqaTNkczZlRTJ4akJ3QW05ZzhNWldiekFyV3NjSzlSWERvM3RF?oc=5"
-        },
-        {
-          "name": "Bharat Fast",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZll6bmlFbzFOS3RnZDhoeG1jN1EtbmZERDB1MW5jR3Z6eERFaXE3ZHNibkJONXhFWkVncTBqR2xDUjFPa3ptYy1LSFRxNll6T3FwbS1jNWxYZXRmNzREZFdJSElFZFM2VWxkRG5VUG5WVDc1bEhvQ1NRbFVwM1RzcFp2WHVCY3RzOUNWdTFPaU5hQ0FSY2tZ?oc=5"
-        }
-      ],
-      "check": false,
-      "added": "2026-12-15"
-    },
-    {
-      "id": "freefly-2026-12-14",
-      "date": "2026-12-14",
-      "startup": "FreeFly",
-      "website": "",
-      "sector": "Consumer",
-      "industry": "Fitness application platform",
-      "stage": "Pre-seed",
-      "amount": "$2.2 Mn",
-      "amount_inr_cr": 19.36,
-      "investors": [
-        "OTP Ventures",
-        "Centre Court Capital",
-        "WestBridge Capital",
-        "Sriharsha Majety",
-        "Nandan Reddy",
-        "Phani Kish"
-      ],
-      "lead_investor": "OTP Ventures",
-      "founders": "",
-      "valuation": "",
-      "country": "India",
-      "region": "india",
-      "source": "Inc42",
-      "source_url": "https://inc42.com/buzz/exclusive-former-swiggy-executives-raise-2-mn-for-fitness-startup-freefly/",
-      "sources": [
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/exclusive-former-swiggy-executives-raise-2-mn-for-fitness-startup-freefly/"
-        },
-        {
-          "name": "Entrackr",
-          "url": "https://entrackr.com/snippets/freefly-raises-22-mn-in-pre-seed-round-led-by-otp-ventures-centre-court-capital-12907180"
-        },
-        {
-          "name": "ET Entrepreneur",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMTRHZlpyQmQ5bU1DWGdPSy16VkptczdqV09PSWFzcVhiQThReXRJcFJaVUhKcVozeF9MSHhzZmt1SlB0cS15Z18zZ3VoTWpDakt3YkFCcGtjcnZoQ2pXS1d4NHdxNFM2UVZiYWNLaFFnejlCckt5WnR0UGFfNkxDQV81bkFvQldLakpqQm1HaU43SnExN0RKdDVQVGhqemFJcFFuZ1FHN09xWFZpVzdnYXJENHJtV19LdlNhVFFlc0RKT0RvQy11b3hfcldwWXo5NGtfTFZyemk1NThSenRmV3hvLXAzNk3SAewBQVVfeXFMTTRvNGRKQk03ZzNlLXJBZHE3T01UOGE1bzh6Y3RtckstcXBRLVdld3E2Ym1QZHRBMWxzVGNzV01SbHlnb1dWdUZtN1VxenFXS2dYalFXTkJEeWwySWQ1RVowTHI0UHBfbkNaRnk0VG40X1FjdWlleUo0M055WTR4Y0xoN3pnRUdzelBQMndjOUV4LXo0dlAtSU16Ny14N2FCRW9kV1p3SDJobGxrdm5HUjYwMU1IbGs5M2tQNDduX1J6bUVCbTFBbm50TXVleVgzNXBRakk5ei02MEhydVQ5cVdlRGRLeWlWNFlSMEQ?oc=5"
-        },
-        {
-          "name": "BW Disrupt",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNc2Q3T1NsazdnR2RMVHFtMVgwb1NDS1Y3Qk94VzBFeEdhT3MwdGt3bGZsY3g2dENWNkVvb0ctQlBMdVJNLTRNOHFBS01JaVQ5Smh0VzlHRDJTbWJnTVRURmdZNFRhOGY4ZnZMTkcyb2hKd1g0MlVDWFlybkw4c1ZqSGZwM1N4aG9vZHJOTUVqcHFfNUdHWjB6Zm1tVGMwVmVKb0pLM0xsQ0ZqcFhXandzS3UwM0RELUFJVExfdThHakE?oc=5"
-        },
-        {
-          "name": "Dailyhunt",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPSnpzZHljdHItQzVLMXgzU0kydXNrdWlET1pISjZuRXNoR3VEVElzY0E1cU9jX0xnVXRHZzlkVjhZVmpybDRDdVpqc18ySUQtc211R2txTlh5VF9QUS1HVnpJX21LRUFBTmRFMnBVQjl0RHF3UnNmTVAtUmJIR0YzeHNzSW9VTVBLRkdBWGVsUkM5UFdPNUZja05oTmRFbzZRR2xNdFgzbUFUM0tYd3FlNEZTWUxhZ2V6d2EwZmd2VUpkSFEzQWJVOTl6LXQ4LWQ0RDljOHJ4VUVzdFNIYVRLb29HU19SYkd1OGgyLUZRaFl6VnNxQ0dnZEY4OTBxZkJF?oc=5"
-        },
-        {
-          "name": "Bharat Fast",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNHRuMlQyVUZiNXg0MEo2ZHE3b1Zmbk1aTDR3U09vR25FT1VQbm5sbDJUN1VTdzRDd3JPamx0YVBlWlN5Y3VGU1RBOXJUMS03MmxELXl4X3o3eWlFNERlaDBXUnpGVm96ZHZfbFpjWlBEaXlzd0R0RXhSalhYTHJER3o3Z3VxQnNuUkY0UzR4U05XTFN6dGJSX3FNLXktdw?oc=5"
-        },
-        {
-          "name": "Indian Startup Times",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQXVJcjd6LW90RkFibHFXR3NTN2o4M0lFQlUyMVZEd3hidnBtbWlvbXdUcGR4M3NXM1BkaXhSRHl4TnlMT045VDBJOGZfMFpkLUdPa0NiTm9scDRqUkh1dHlmVDlXWlZ2MElRWEU5emVER3pmNkswR3gxbkJ0OXRST0lza2hocGxhOVMtb050NDhjZUFMZW1tQUlVdzJlV2Q5a2ZWb3ZlTThXNkNlNGdjZ0liVXN6SlR3QXRHMzlzekZBOVRzUUhhTFdxN3c?oc=5"
-        },
-        {
-          "name": "SiliconIndia",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNUjdxSDMxU3VOOGp2RllsdlNCVm1vYzAtY1NrU0xSY2h2Q0cwd2trTnkyR2pyUVlMM2hMZTYwUm5NbWhDMXhrNERIemExc0M3cFo0RTF3c2hmeUhpZHhIWXNMMmRCRnZpc1dnek1QWWlyckhJVmp0bTAyUVhhM01sRFdnQWNhYzZoMDAxSmdZWTlsaVFULThkZ2cwWUg3UGpuem1zLVRLaFFOU3pLYVlEOGtMRXMzaGJTS3lXaVlrVXhySUdMSEs3TXZCcEJfZUVQeFJadWtyQldZZTdFRkNKampRRQ?oc=5"
-        }
-      ],
-      "check": false,
-      "added": "2026-12-15"
-    },
-    {
-      "id": "eloelo-group-2026-12-14",
-      "date": "2026-12-14",
-      "startup": "EloElo Group",
-      "website": "",
-      "sector": "Consumer",
-      "industry": "Consumer AI and entertainment",
-      "stage": "Series C",
-      "amount": "$80 million",
-      "amount_inr_cr": 704.0,
-      "investors": [
-        "Hornbill Capital",
-        "NBCUniversal",
-        "MIT Investment Co",
-        "Play Ventures",
-        "Kalaari Capital"
-      ],
-      "lead_investor": "Hornbill Capital",
-      "founders": "",
-      "valuation": "$490 Mn",
-      "country": "India",
-      "region": "india",
-      "source": "Entrackr",
-      "source_url": "https://entrackr.com/decoding/decoding-eloelo-founder-retains-1607-stake-as-valuation-jumps-44x-to-490-mn-in-series-c-12906081",
-      "sources": [
-        {
-          "name": "Entrackr",
-          "url": "https://entrackr.com/decoding/decoding-eloelo-founder-retains-1607-stake-as-valuation-jumps-44x-to-490-mn-in-series-c-12906081"
-        }
-      ],
-      "check": false,
-      "added": "2026-12-15"
-    },
-    {
-      "id": "trefoil-packaging-2026-12-14",
-      "date": "2026-12-14",
-      "startup": "Trefoil Packaging",
-      "website": "",
-      "sector": "Manufacturing",
-      "industry": "Packaging solutions manufacturing",
-      "stage": "Undisclosed",
-      "amount": "Rs 300 Cr",
-      "amount_inr_cr": 300.0,
-      "investors": [
-        "HealthKois Fund III",
-        "Discovery II"
-      ],
-      "lead_investor": "",
-      "founders": "",
-      "valuation": "",
-      "country": "India",
-      "region": "india",
-      "source": "YourStory",
-      "source_url": "https://yourstory.com/2026/12/hyderabad-based-trefoil-packaging-raises-rs-300-crore",
-      "sources": [
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/hyderabad-based-trefoil-packaging-raises-rs-300-crore"
-        },
-        {
-          "name": "ET Industry",
-          "url": "https://economictimes.indiatimes.com/industry/indl-goods/svs/packaging/trefoil-packaging-raises-rs-300-crore-from-healthkois-and-edelweiss-alternatives-to-drive-capacity-expansion-and-global-growth/articleshow/136755237.cms"
-        }
-      ],
-      "check": false,
-      "added": "2026-12-15"
-    },
-    {
-      "id": "bharat-semi-2026-12-14",
-      "date": "2026-12-14",
-      "startup": "Bharat Semi",
-      "website": "",
-      "sector": "Deeptech",
-      "industry": "AI enabled image sensors",
-      "stage": "Undisclosed",
-      "amount": "$24 Million",
-      "amount_inr_cr": 211.2,
-      "investors": [],
-      "lead_investor": "",
-      "founders": "",
-      "valuation": "",
-      "country": "India",
-      "region": "india",
-      "source": "Vocal",
-      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMGtTREkxRWYxbGJsTjVlalg2alh4REdvYzBxTWh1eWRqR1ZVRG92ZWlCZDIwQ1hBd1lSOFM4b1FLRWEzejdyaVNjbFNNaURWZWNFWXc3YVRqaEdMZHZ3V0U2a3NrdWlJdkJmNExTR1hlajFINEZnRml0Nlh4SnpLVHAxOWpqd3FTa0pkbGwybnZoakZfeExSOVBsdThOMmRQb3N4U2dKRzM?oc=5",
-      "sources": [
-        {
-          "name": "Vocal",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMGtTREkxRWYxbGJsTjVlalg2alh4REdvYzBxTWh1eWRqR1ZVRG92ZWlCZDIwQ1hBd1lSOFM4b1FLRWEzejdyaVNjbFNNaURWZWNFWXc3YVRqaEdMZHZ3V0U2a3NrdWlJdkJmNExTR1hlajFINEZnRml0Nlh4SnpLVHAxOWpqd3FTa0pkbGwybnZoakZfeExSOVBsdThOMmRQb3N4U2dKRzM?oc=5"
-        }
-      ],
-      "check": false,
-      "added": "2026-12-15"
-    },
-    {
-      "id": "pleadflow-2026-12-14",
-      "date": "2026-12-14",
-      "startup": "PleadFlow",
-      "website": "",
-      "sector": "Other",
-      "industry": "Legaltech platform",
-      "stage": "Pre-seed",
-      "amount": "₹1 Crore",
-      "amount_inr_cr": 1.0,
-      "investors": [],
-      "lead_investor": "",
-      "founders": "",
-      "valuation": "",
-      "country": "India",
-      "region": "india",
-      "source": "openPR.com",
-      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdk9saW16eW1hOVdlaUpHcVF5SmhnYVBnb2NTRVRoRE5JLWd6WWdsVlA0enNOS3F1amxtcnRnSzZHTkxPd1QyenhDWUZuaU1qYkotOEZCNHBac01CZFVPVjd6WHQyclJRM2hsMHJMek95NFFIRDJsRTBSa09KMHRrNXZDMTZYYWdoMVNTcHBLRF9INzdLTXc?oc=5",
-      "sources": [
-        {
-          "name": "openPR.com",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdk9saW16eW1hOVdlaUpHcVF5SmhnYVBnb2NTRVRoRE5JLWd6WWdsVlA0enNOS3F1amxtcnRnSzZHTkxPd1QyenhDWUZuaU1qYkotOEZCNHBac01CZFVPVjd6WHQyclJRM2hsMHJMek95NFFIRDJsRTBSa09KMHRrNXZDMTZYYWdoMVNTcHBLRF9INzdLTXc?oc=5"
-        }
-      ],
-      "check": false,
-      "added": "2026-12-15"
-    },
-    {
-      "id": "arthro-biotech-2026-12-14",
-      "date": "2026-12-14",
-      "startup": "Arthro Biotech",
-      "website": "",
-      "sector": "Deeptech",
-      "industry": "Insect biotechnology",
-      "stage": "Grant",
-      "amount": "₹24 Crore",
-      "amount_inr_cr": 24.0,
-      "investors": [
-        "BIRAC-RDI Fund",
-        "BIRAC-RDI"
-      ],
-      "lead_investor": "",
-      "founders": "",
-      "valuation": "",
-      "country": "India",
-      "region": "india",
-      "source": "UoH Herald",
-      "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQU09YS0JUcXp1MnY4MWh0dGQtTTNqcElpcVEtVUlwZ1c3NV9Lbm9SQ1E3UVYyTDlOX2Zha1puV2pBQUNGMmxHemxMcGw2b0JlV2ZCWHJjbWlreEM5djdNRnpQYnJYWFlPZGdjcWdYMm9Ba3NPZjZOdmNTNTcwbUYzV0ZFUVRjNlpxNTF3b2NkX29uTk43MmFUUTZaRnJTVzBzUWFZb3dpZXZkNDEwcTA5MTFnNG1QZWJnR0xyUzdlelBOdXVGWl9TWDFRS05BVGU5MXd2d3A5Ump4LVRIWUVLcg?oc=5",
-      "sources": [
-        {
-          "name": "UoH Herald",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQU09YS0JUcXp1MnY4MWh0dGQtTTNqcElpcVEtVUlwZ1c3NV9Lbm9SQ1E3UVYyTDlOX2Zha1puV2pBQUNGMmxHemxMcGw2b0JlV2ZCWHJjbWlreEM5djdNRnpQYnJYWFlPZGdjcWdYMm9Ba3NPZjZOdmNTNTcwbUYzV0ZFUVRjNlpxNTF3b2NkX29uTk43MmFUUTZaRnJTVzBzUWFZb3dpZXZkNDEwcTA5MTFnNG1QZWJnR0xyUzdlelBOdXVGWl9TWDFRS05BVGU5MXd2d3A5Ump4LVRIWUVLcg?oc=5"
-        },
-        {
-          "name": "The Hans India",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQXzVqX01lcTVwMjVPMkVudktucmdPU3NHWGRta3hZNWl4UlJUTEZtLTZsS1FLTEVyU3pMWkZ2SXBBRWdPQmNxd1ZVUERSMEZvdjFodzBfSldJTDRUbHozcUhlZ0Fyb0dBTjg4aWxFemg2OFAta2prQmJONWYteVhZMWxGRmlFWjY4S3FYOUtRdXRoR2x4WFlkLVg1Q2kwVk1nV2lrTi1BR2ZTV1BsRXVkNXBBTkpBd0XSAbwBQVVfeXFMUFNaRUpZZzJhaTA1QkFzcWUtSURFb3Q3T2N5N3YzSWpvWXNGdXh2dDRIQ1Y2cEJuY1pfX1BmWUZSRE1HMXFnb3NaTkhPd0I5eWN0UWdxd2xpTjAtcGFQRlNBWmVHWHdCVTFtZ0lPcEVaSmR2dFFOTkx5czdrVkpjRlN5dVRLLWN6bWJuNWRmdEFVUThsZGhnb3Y5UktwRjBjY29USTFJOHBlMERGVURUM2tjbW5mWC1DWTZBeVI?oc=5"
         }
       ],
       "check": false,
