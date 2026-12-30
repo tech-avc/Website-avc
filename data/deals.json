@@ -2,6 +2,76 @@
   "schema": 1,
   "deals": [
     {
+      "id": "masai-school-2026-12-29",
+      "date": "2026-12-29",
+      "startup": "Masai School",
+      "website": "",
+      "sector": "Education",
+      "industry": "Edtech skills training",
+      "stage": "Undisclosed",
+      "amount": "",
+      "amount_inr_cr": null,
+      "investors": [
+        "Saral Incorporated VCC",
+        "Capria Ventures",
+        "Omidyar Network",
+        "DSS Investments"
+      ],
+      "lead_investor": "Saral Incorporated VCC",
+      "founders": "",
+      "valuation": "Rs 1,050 Cr",
+      "country": "India",
+      "region": "india",
+      "source": "Entrackr",
+      "source_url": "https://entrackr.com/exclusive/exclusive-masai-school-valuation-surges-25x-to-rs-1050-cr-in-new-round-12960280",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/exclusive/exclusive-masai-school-valuation-surges-25x-to-rs-1050-cr-in-new-round-12960280"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-30"
+    },
+    {
+      "id": "unmannd-2026-12-28",
+      "date": "2026-12-28",
+      "startup": "UNMANND",
+      "website": "",
+      "sector": "Deeptech",
+      "industry": "Defence technology",
+      "stage": "Seed",
+      "amount": "$5 million",
+      "amount_inr_cr": 44.0,
+      "investors": [
+        "Accel",
+        "Speciale Invest"
+      ],
+      "lead_investor": "",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "BusinessLine",
+      "source_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPS29nazA1eEs5NTdTUzlpTmt4czlQN1JjQ2dWdF9XSUlBQnJnbVAtMHhCbmc5ZmJYN3VpQlRVSUF0dTloZXdZOEtjSHNhNW1BaVVSWV9qQ3Q1bW5qS2IwQ3RhaXFUZWhPenZTNkFxTUk5NzI1Umhvb1RRTUR3ZVNOZEpqejNzNkthZXJfTExlOTRualpKRDdhMFVkZGFFZ2lWYm00VU9sN2VhMFNZYWZyaEVkRW00T2JIVlhMei1NenJ5V3JvRHp1Rk5wNzR2X21yN3NvbkYzTFM4OXF1ejVqbXk2amJoTEU3RnotWmpCMNIB9gFBVV95cUxNZ1BUXzY3TEhYMmlPWkdXOTlJT2hLS2pvRW9FeHM1LVpSNnFKT0JMMV8zMFlIU2JidHhaWWZWamJYcnNveF96clBaelRXdl81aXdTMHZsYzZYZ3A3dTJ4ODdtbkotZElHQjlILUdrcTNvbzZhSmNRZUNFSFR6MHlKdzlqcEhrVEdFYnYxYm45dGRFUGM4cFI1bnc0VUpxYl8wS3l1R2ZGODkxb2xpNjJZVkctTU9BOXZvT1lxUzgxbGhPd09DSkxZYWZOMHRNTXpyRVlLUDhxSUFHNE1ZZ0Nkem92ZnZ1OVpEcTZpcjNCaVlLejRsamc?oc=5",
+      "sources": [
+        {
+          "name": "BusinessLine",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPS29nazA1eEs5NTdTUzlpTmt4czlQN1JjQ2dWdF9XSUlBQnJnbVAtMHhCbmc5ZmJYN3VpQlRVSUF0dTloZXdZOEtjSHNhNW1BaVVSWV9qQ3Q1bW5qS2IwQ3RhaXFUZWhPenZTNkFxTUk5NzI1Umhvb1RRTUR3ZVNOZEpqejNzNkthZXJfTExlOTRualpKRDdhMFVkZGFFZ2lWYm00VU9sN2VhMFNZYWZyaEVkRW00T2JIVlhMei1NenJ5V3JvRHp1Rk5wNzR2X21yN3NvbkYzTFM4OXF1ejVqbXk2amJoTEU3RnotWmpCMNIB9gFBVV95cUxNZ1BUXzY3TEhYMmlPWkdXOTlJT2hLS2pvRW9FeHM1LVpSNnFKT0JMMV8zMFlIU2JidHhaWWZWamJYcnNveF96clBaelRXdl81aXdTMHZsYzZYZ3A3dTJ4ODdtbkotZElHQjlILUdrcTNvbzZhSmNRZUNFSFR6MHlKdzlqcEhrVEdFYnYxYm45dGRFUGM4cFI1bnc0VUpxYl8wS3l1R2ZGODkxb2xpNjJZVkctTU9BOXZvT1lxUzgxbGhPd09DSkxZYWZOMHRNTXpyRVlLUDhxSUFHNE1ZZ0Nkem92ZnZ1OVpEcTZpcjNCaVlLejRsamc?oc=5"
+        },
+        {
+          "name": "TechnoSports Media Group",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMXVPS0JycmtTMTNMX1d5bzBoZ3V5UF9hV1lpWDUtcXNJNGdmOXNZblpuNVJUSW5oOFZMS25vN1NnRlFtTThRX09DMnhLLUJ2UV84SWRqTHR4R2FvY296UExHcE9vUVBHcTgxc3FnenJ6QXRVcHlFT1VWaGloWUdVbG5TODRZZGRWbGJRU0REQQ?oc=5"
+        },
+        {
+          "name": "Dailyhunt",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQTXIwRkQydXZCdmNWSm1HSGVHRl9lVGp5MjRLaEJqU0dKTVJRZGpQc2M4TEhUcWlwcGZzVmtnQl95bGc5ZHdKUndBczRVZEtNbl9tTmJTYVRjelJ1LUtmdkJZVHpZVGdySEF1S05VVUhJaEVpOXowdS1QQ0lCempfTGI0VElmVUtqb0pGRGFYenFHVXlLS2JYWlBHT0xXcGhSZjVDdmdrRmZCWVlGZE03a3p6a0FqendDVkZweXBJZHRBWVUwaXZ2XzJYQ3FRZ1IzaU5aT1RJeUxtQXBJY0d3YVhUMGRVdVlVSWNJeDJ2aGN3Yy1xUFpESUNibDY?oc=5"
+        }
+      ],
+      "check": false,
+      "added": "2026-12-30"
+    },
+    {
       "id": "kleenest-2026-12-28",
       "date": "2026-12-28",
       "startup": "KleeNest",
@@ -33,6 +103,22 @@
         {
           "name": "SiliconIndia",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUGpVTWNOU3J1eE5SNi1RUWNnd0tpb0FRamkzbmM3MHJVbXpGeWNpaVZlZUwzQVk5X0lJTWxVQkRzcFY0QkwyamlUMkt2NENSeHRzT1BMVDRuNURjZXdRbUg2VDhiUjQ1d2FVOXNnTlQ2WWNiU0xyelR1MmJkVFlwMVUtQmExVkt0RWxScTUtRk00WTVoRlo3SDY0Q1N2V2xSNnZTWEJsYmZHSzgyU3FfTlZ6UFh2cHdpY0E?oc=5"
+        },
+        {
+          "name": "Entrepreneur India",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVW9FeUgzT1lrUGdka19QM3VlSm5iV0FFMHZjSUpjeGdqR3RpYksyTU5zVUF5bTB3X0JWTFR1cENBZERqRm1sSUJsNmxMMzF0VXl1cW1CTmhVOUIyVzBVQjR1eUV0eHJ4T2hZTXktUU51RXF4WmJOb3BEckxFdzc3RldoMXlQeFFmS2VyLTF0VFVIaU1naThvNVJyZ0M4R0pPZkdiTEZkeE5idWJZSGx3Y3FLaw?oc=5"
+        },
+        {
+          "name": "ET Entrepreneur",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSjdXZzBNRk9tOU1NcWFqTzNzemVYeWJ0NU01UnVEcE1BQ2FqY2pQMEwzdFhWMHpkQ3BzQXpYdVRwSDlncTM5SUF4UXdIMVdEc0NIcnQxYjI0VXdpVnBmZ3NoME1YOGtZQVNTQ2FYVnlpNTFNOEZxYi1Gazkwc2E4MGZzUThaTW1URmxPRlR4QmE1blU1SGlZa3dYOGUxUWVFMUhDeFZzOF9fLWxFeWl5aUpJY3N1MUJYSVJ4MHhUWDZzYUtKYnhnaEFhVS3SAdIBQVVfeXFMTURJUi1sN2FOb2FuSkExZ1FkTkZSOHBJSVU5bllmVzdDN3VJdHpuTnVRVldTOS1naUtsSGRYZ1RkQkdCVVRCaXlpM3poNS1sVjJJN3BUNzlBMFp1OHEzdDdISy11MmFla1pLbkI4ZDhKbHZyX052REcxQV9YNTNJZ0NjaDV0MFA3eGI0N3FhZ3U0djZfTTdNSU16WWI0R0l6ZDVFMEZhbXFTUDRSS080VmdlRWxSWFJLM3VzQnlyWnRRY0RtSHpiWDlxcmdMZ1l6UERn?oc=5"
+        },
+        {
+          "name": "Indian Startup Times",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPem9yU2VrSnBzT1VFMFRLQWFFNGxqNWJEd2dJMUNsS1J4QmlCWGFYQmFPMzltRnhjLXNvMERJdGgzVWdRM3NKbmlXME5mVXl4ejNtZERfaGVUVXNtc3NsY0JQZmYybVZvX2x1Q0pqTHdYckh1cU9NTzhvOGRTcEdGMkc5b2Z1ZHMxbnBXRjJqcExuWWpUdmgxbzdjZXhNbnA1MVFlN2ZQVGlPQWlaTTBCczA5bmlyLTNfSWlrV2JqNDBtWGxSczZPQzNHaw?oc=5"
+        },
+        {
+          "name": "Business Connect Magazine",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9jcWZMM2VXQmJPWFlWc0hucGY3akF3bWptRVpVZm5HT1Q1eTl6X1Z3Y3AwMEdoNWRsdUc4dWpIMEJFSzVtbGg3TjhjUHBNdUc2M0hPYVY5bWdESFFPRGNPSUNYYlJ0cUM2NWZXYjZNNG1PVmpCQnBRUkZVZ1dBZw?oc=5"
         }
       ],
       "check": false,
@@ -70,6 +156,14 @@
         {
           "name": "SiliconIndia",
           "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOLTdyRzQzZkJ3UkpucThPNXVvWDM4UThzMDNrZ01QWVdCTmZLUWVYVUt1a1BTQjFxMkZySVluWTB5UkJWNlgxTm0zajRQUTlucTlmbWhscTBDeDBnNWc5bGh2VW16V01XdnVLVk95TlAzMDlTdEVNdkpPTER5MXd3dU9vanJGMFVIMm42SHd2LUtreGYwX2ZOcUlBdjdkTFRUVGpPVXVia1RwUmhRX25MZjRPeDJIVndwZ09rZkNJUndDV18waDdObHVQUTZWZlQwbFVPb2dkYUo2T2YxUkloWE9RRGlDOWdoeGRn?oc=5"
+        },
+        {
+          "name": "BW Disrupt",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNblVvcWlkeDdFR2htR1Rwbm5WbllQNnoySFZvTlozS2U1OGI4WnA1LVRwcU0wblVuTjVMNnpLLVRqQXZzR1BPZHFFOHBadTFoVzVPY3ZaRUdiWndSVk1rWjEtTnhoZ295TVNZeFlHVVBkMUhkZmhQcVhVUmRHLTg0SXR2SERGUjVoWHVsZG4wWlFna3RYVmM2ZDc0Tmt0RE9pNkFrcHBR?oc=5"
+        },
+        {
+          "name": "Entrackr",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZWV4bXlndFU0WEwtSTlIc2FlblNac3VYYnJrVDJodnJJYlJCN0xKNFBRU2dZNDFXdXJ5T2FJTUV5Z2NfNjR4cVMyXzlQNTFpRElTNmRQSE5xYjg2T1ZyTFh1ZXp6SEdVUll1OHQzN3NTN2E5dm9YTVBRM1hSb3F6WkktbU1CcUZTNnMyYnpwVl9GLVJ6RHdQTlhPMVV5RnhvN1djSjRQeHBCRmN6bUhTMENzZ1lIeEZGeGpjd0RvdFZFZkk3WWlINUNpVTVsTm5T0gHQAUFVX3lxTFBlZXhteWd0VTRYTC1JOUhzYWVuU1pzdVhicmtUMmh2ckliUkI3TEo0UFFTZ1k0MVd1cnlPYUlNRXlnY182NHhxUzJfOVA1MWlESVM2ZFBITnFiODZPVnJMWHVlenpIR1VSWXU4dDM3c1M3YTl2b1hNUFEzWFJvcXpaSS1tTUJxRlM2czJienBWX0YtUnpEd1BOWE8xVXlGeG83V2NKNFB4cEJGY3ptSFMwQ3NnWUh4RkZ4amN3RG90VkVmSTdZaUg1Q2lVNWxOblM?oc=5"
         }
       ],
       "check": false,
@@ -170,6 +264,10 @@
         {
           "name": "SiliconIndia",
           "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVVE0eWp0bmNvcnhRcWo2T3BrUEZHWkVWMEVEUG1Ub1k1bDRseExKUmRHWFFwVExKbVAwbnhNSmwxV1I0ajdNTHJ1NHE5aEhGLUtKSnRyckRwYkJVa3dWUllwRjk0b05FY0FoU3c0eWdtd0FjRGR5dGF4WnpKeTZ5Q05keU1mMjFENGxETlN3djNUSy1UT3owUHF4TDJEWE01M3lXWW9wVDdEY1IxX09HSmU5SmtSQ2dQUEs2dzRfN1RJanZ4V2NySGRoM3Y?oc=5"
+        },
+        {
+          "name": "CXO Digitalpulse",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNnc4M3J2TTh6Ynk5bHhNQmowd19IMXhPR2NFaUpKazJFYWpFRU1zZW9GWXgyQjYzYlk2ZzdZT3gtdTRSb3RDTGdIYWY2VHF5bmJwSHhVZGtVdTRWRl9CV014dWxQTVZuZlZ2OVl1UVhFelFxYXQyYy1FU00yTmpyMUZWc3lUenhETzlFbWNhcmhPNDVhOUI2TDJsd2V1V1ZWUXozTmVwYVQtVURWX1hqMDNfLTNReXJjQ3cxS3JQeTQ2bGthNWE5UUo3SDdwT0E2OXB5czgwQWJTVmxXZFVYcVV0SXk1bm5BbjQ5Qw?oc=5"
         }
       ],
       "check": false,
@@ -1135,6 +1233,10 @@
         {
           "name": "Indian Startup News",
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQzdkTFF4UEp1TDBIV3huN0JzSXBGTmJNSmJHaWo4a1FDczRKSDVmc0ZoNm5uVGtjTUpPQ0xBdThoaUE4STdNUzZLRUZ1VEZqM3lHT3R1SGtaWmpNUHM2N1Y3T0pCUDl5dGZOZm9oYTZxVURXWm1JOHJDNERkYUJ6X0xJdk5RS2VBY3pteHpuaEhQWGNpY1VKM0R6MVVjRzNUUExsZUdrOUdmenE1ZWtoR2luTUlObG9nV1NjN3FncHM3N2vSAcMBQVVfeXFMT0M3ZExReFBKdUwwSFd4bjdCc0lwRk5iTUpiR2lqOGtRQ3M0Skg1ZnNGaDZublRrY01KT0NMQXU4aGlBOEk3TVM2S0VGdVRGajN5R090dUhrWlpqTVBzNjdWN09KQlA5eXRmTmZvaGE2cVVEV1ptSThyQzREZGFCel9MSXZOUUtlQWN6bXh6bmhIUFhjaWNVSjNEejFVY0czVFBMbGVHazlHZnpxNWVraEdpbk1JTmxvZ1dTYzdxZ3BzNzdr?oc=5"
+        },
+        {
+          "name": "Know Startup",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaTNQTjRMM19qOWNySUg2Z0tvOFU2cDRKMFlkMDBYTy01WC10MXFPNmV6b09XLUxlWTVXQ214Y0VYcU1sYlNPSFc1Wm4yYVBFYUdnczlxUHprY2dkMXowUzlRZkktc1h2WXZLb3M4LVZaRE1lZkxLbjhmclhTZWI4T1dfaUZuMDQ?oc=5"
         }
       ],
       "check": false,
@@ -1786,452 +1888,6 @@
       ],
       "check": false,
       "added": "2026-12-18"
-    },
-    {
-      "id": "vyomic-2026-12-16",
-      "date": "2026-12-16",
-      "startup": "VyomIC",
-      "website": "",
-      "sector": "Deeptech",
-      "industry": "Satellite manufacturing and navigation",
-      "stage": "Undisclosed",
-      "amount": "$11.5 Mn",
-      "amount_inr_cr": 101.2,
-      "investors": [
-        "Rainmatter",
-        "Rainmatter Investments",
-        "Speciale Invest's funds",
-        "GVFL Emerging Enterprise Venture Fund",
-        "BYT Capital Fund"
-      ],
-      "lead_investor": "Rainmatter",
-      "founders": "",
-      "valuation": "Rs 560 Cr",
-      "country": "India",
-      "region": "india",
-      "source": "Inc42",
-      "source_url": "https://inc42.com/buzz/vyomic-bags-11-5-mn-to-manufacture-satellites/",
-      "sources": [
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/vyomic-bags-11-5-mn-to-manufacture-satellites/"
-        },
-        {
-          "name": "Bharat Fast",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa21TT0RDUWtLaExyNmVUWTdtU3FqUm92OXliOXpqMERfU1NLeGVSamticzdTZGNwcURITThQbjNtVDFuMGM0U3BsSUtjM0h0TXZEaktIV1I4RlhhakxSMlVMM0ZYck5keFJXWkt1ejcyZzg4d1prYXBhYVlaTkl3d2x4WDZFX0xfTzZmQzBfbGRYNnFDaWpB?oc=5"
-        },
-        {
-          "name": "Entrackr",
-          "url": "https://entrackr.com/exclusive/exclusive-vyomic-set-to-raise-rs-106-cr-led-by-rainmatter-at-rs-560-cr-valuation-12914128"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/vyomic-bags-115m-to-develop-independent-satellite-navigation-network"
-        },
-        {
-          "name": "ET Entrepreneur",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZE1sMmZYYlRoSG5mT3dqTGJCdzRmajBKU0RORjZNLUwwSkgtc05mQ0NjR1YxWkRXcGRieHp3Y1BSM3I3RGNUSm9uLVhaVmJSY1lqYWNLcjZfc19aNHZhUkdPYnp2enhOMDAtZlEybW5OTlJUQURfd0xoelotN19qcTBFaHpfYWlpOVpXVV9IekRoMWk3X2pZMHQzV2RsMEZremRQOVFsLWFPSkRsOXRxcUF2VWdzMkplZktqZ9IBwgFBVV95cUxOeTR2QVRGREtQNE9paGktREJRTGxFLTNlODRlMUprUHY1ZWl5YkNSV0txN0JMNFpWeVlhSXhLVllXVEM5VlEzbHo2Ry1ENC12WnJwclBOX1FJaS1XOEdmZTRvTmNCcGFmNjh4SGNlb2RzLVktV2l3eS03VTVMN3NYUmo4bnM3M0k2UEczclZoMzJNVFJCRFVEcmNNYUEyRm5tNjNKaEwwWXNVWEh3aE1yd3dzOF9XSENmemdRRnZJdkE3Zw?oc=5"
-        },
-        {
-          "name": "Moneycontrol.com",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxON05XcDBHcVNEUUE4SV9TT19FNzcyN1kwcGZCREZBUFp3NlVxdlY4azA0R1NtWW5adWF3bWpOa3Z0WHJ2bWZ2RHVMNWI4QnVmcVdJNHdoM1QyODRzVTFlNlpMZTVtT0tiUkZpUTZJVGJUSDlLWk1VQnotSVlaR1ZhaTVXQ1NCQ1NIMFJjM1c5WmhLOEVfZGpndU5nQVBZcWFfOURMYTRsNmhNYkpVanZuQ0V5VkFVTGNvS3ZWZTBwQk1pVW1YUDZWS3Q0VzhHUFZCRWRDNGRFS01YM0wwQUVzSTZGNEF1VkdzdUU0UXRidDJhSmho0gH6AUFVX3lxTE1lVkdlS1EwSFVMeFFCSzlhNnJLVThidExUSmVFWmlxckFSMHB6aHI5UG9YSHdEZ3VJbzJVVlpWMjZEOUZIVWxoclVPX0Y1MkNGUU14NE8yQW5nS1dwRTEySWdZU3JRM280Qy16NXZfNE1TYVJUZkZTTWVkZVBPZFk0R1N0M0tKNExsU0dkR2tqMVJsTUJnbzExeXMwQVpuc0t2R3NVWEppNzhNTzV2V0g0YVdGaWNwdG5RbW1FTlAzWE5yZDVoVDVnYTRDTlB2anh1Y2tJc3c1T0EybXRrZGlyREw5NUc0akswbVY4RFVaZXhYYVV4elZRRGc?oc=5"
-        },
-        {
-          "name": "The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPYk43S2c2YktYbmxaSUZXOUhVeGxBbzAtV2k3Z1E5cXhaU0YzaUNxa2J0Y0VFSFl1VTV6bjZfYVNLTU42bDJ4YzZ6bWp6T2pHckcyX2RIcG5ZN1ZMQ3BlRGYyNUgwaGN6THZOZkl4VnZEQ1hqamZtQ3JzMjF6dW5CTm9vdmhiOEJ5X1M0M2V5RU1obFFJMjgyV1FtbnRFQmcyZ25TWVFjQ1VQX21Gc2laZnp5bWJpa1VBS0dGOHlwSUhaZU1MM0gxUkhSZHJueGRFdG9FeHFRa09iNXI5ZjNuLUZoNTZSNUJ2N1h5eGxn0gHzAUFVX3lxTE56WnNCczlHOW1GWURHMXJHa1drNGd6c0lxbmpuQUs0VWFUUW15WlFNeFcwZVBkU2t0R1BDV05Kbmlza1dSaHhQZmxaTzBOejRhZ1JuQmRKdWhkamxON05IY2I4dnhwWkJDWmNwNHRCM1pmTFRHTXVYMXg1U2pwVVlndmtSTTRPZXVESE14NDh4MXBZTkNyaHI1WjNSNHo3XzN5Z0hOVURxekNZbHFWVklZTmlWZUdPQW9XRmFMM0xVWjVwbEJiZjJobnhZRFBMM19Vcy0xRUhrbE1JYm5ETnNYYm5MNHNGR21MekRrVnE2Y3NpQQ?oc=5"
-        },
-        {
-          "name": "TICE News",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVEJ6UEdBNEo2S3F6OWlrTWdZY3dOVVdDdjRNVzl5dm9IU0tHRk9JYjNHWEFmSWtuR1NNZVN1WDhiWmkxNzVLOW1kQWF6bi14ZEFDOXNUejRQUjYxWTJNSXlVX0E0N3pRc1lselE0TlFsQjVpOE5meDFULUM1WXBfM2xaWTNLN1pXZGpVNGM5NExKYnQ0dldSWVJQdDBDcy00Y0dLcnRoRG5OcG43M2lz0gGvAUFVX3lxTE9UQnpQR0E0SjZLcXo5aWtNZ1ljd05VV0N2NE1XOXl2b0hTS0dGT0liM0dYQWZJa25HU01lU3VYOGJaaTE3NUs5bWRBYXpuLXhkQUM5c1R6NFBSNjFZMk1JeVVfQTQ3elFzWWx6UTROUWxCNWk4TmZ4MVQtQzVZcF8zbFpZM0s3WldkalU0Yzk0TEpidDR2V1JZUlB0MENzLTRjR0tydGhEbk5wbjczaXM?oc=5"
-        }
-      ],
-      "check": false,
-      "added": "2026-12-17"
-    },
-    {
-      "id": "genworks-health-2026-12-16",
-      "date": "2026-12-16",
-      "startup": "GenWorks Health",
-      "website": "",
-      "sector": "Healthcare",
-      "industry": "Healthcare solutions platform and medtech distribution",
-      "stage": "Undisclosed",
-      "amount": "₹65 Cr",
-      "amount_inr_cr": 65.0,
-      "investors": [
-        "Somerset Indus Capital Partners",
-        "Evolvence Equity Partners",
-        "Wipro GE Healthcare"
-      ],
-      "lead_investor": "Somerset Indus Capital Partners",
-      "founders": "",
-      "valuation": "",
-      "country": "India",
-      "region": "india",
-      "source": "Inc42",
-      "source_url": "https://inc42.com/buzz/genworks-health-nets-%e2%82%b965-cr-to-scale-healthcare-solutions-platform/",
-      "sources": [
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/genworks-health-nets-%e2%82%b965-cr-to-scale-healthcare-solutions-platform/"
-        },
-        {
-          "name": "Entrackr",
-          "url": "https://entrackr.com/snippets/genworks-health-raises-rs-65-cr-from-existing-investors-and-wipro-ge-healthcare-12914853"
-        },
-        {
-          "name": "YourStory.com",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR1RJbkFiQ05vMkdRY2lSUm1kYTdjMGN0SWFzUllGZjcxNDVsRnNsTTR6bGxpZVJZdWRlVlZ0OGUxQ2JraGo1ZTRQbld2b1VvVHpCbS11SW5zSlpoY29MYlZGWVFmYmppVWFVNkhLUVVENFU5RE1kRTZjWmtTRktPNnMyVl94ckdqSHV6RDFTTHNKWlFKMC1kWV9wMWJZVXJRdC1KVVNRLVJ2bWNtdS04?oc=5"
-        },
-        {
-          "name": "SiliconIndia",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVkI0aWR3X0RwYUNOWVpzVmN5T09JS1pyeDVCMWk2YU1hNlF1S0FzX3JOdy1QLXNuSnl0SktpWkoxanBiR0VMMHpJZDZVTW9Razk5TUM3R3pDWkZhV3lrQ0VGT1Jsa1c4SXVQQ3hKZ1RfWUZSeVNSekpUNG1tMTVfeEl5T1N3VlJ3QWY2Z1I3X0I3RUkzSDcwLWpXd1NZWjlnRUVvWjhjNmc2XzZQc3FYWnIwY2hDbUNmVVgtaG9YX1A3TFhzVHBBd0R5WWFyZw?oc=5"
-        },
-        {
-          "name": "Indian Startup Times",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNb2toNFdId2FkVm5oUld5RG5SRTZlU29LLXBTeEZlMUFKZHh5T2FieHAyUkpvRTIwUWhwbmdoVjF3emNZeDZmazhObUd0TV85ZXJXMTNuYzRDb3Q3cEl2TXdsZTkzMGI3c0VnTW9ISDBFSUZ1WjRWYmhJblhjSWg1VGtXVGZTZEdIX0dBS0ljSXZCNDhuVUtiN1ZFS3pEYXE0QUFoZnRVWHdsRFBOVUhKS3hLVGo1WEY1QTF3QnFzaUp2cEN5U2F3dQ?oc=5"
-        }
-      ],
-      "check": false,
-      "added": "2026-12-17"
-    },
-    {
-      "id": "dynolt-2026-12-16",
-      "date": "2026-12-16",
-      "startup": "Dynolt",
-      "website": "",
-      "sector": "Deeptech",
-      "industry": "Power electronics manufacturing and EV charger design",
-      "stage": "Pre-Series A",
-      "amount": "$5 Mn",
-      "amount_inr_cr": 44.0,
-      "investors": [
-        "Transition VC"
-      ],
-      "lead_investor": "Transition VC",
-      "founders": "",
-      "valuation": "",
-      "country": "India",
-      "region": "india",
-      "source": "Inc42",
-      "source_url": "https://inc42.com/buzz/deeptech-startup-dynolt-raises-5-mn-to-scale-ev-charger-manufacturing/",
-      "sources": [
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/deeptech-startup-dynolt-raises-5-mn-to-scale-ev-charger-manufacturing/"
-        },
-        {
-          "name": "Inc42",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWjN0eFdEUldVb3gwaUtwM1ZFWFRjOGFodWVpcjhBU2pnVG1iQS16UzVacVIzOWpBTkU1emw5V0ppZXNMX01oMGM4Yk1UQ094bTFCY29WTDI1NEYwTEJpYTlBMU1yZk02Z2ZJMmlVS3ZuNlZZWXZsNHZHN1ItWVNKYWh6WW1zdUVLdTIxb1IxR1ltNjFGX2FpUQ?oc=5"
-        },
-        {
-          "name": "Entrackr",
-          "url": "https://entrackr.com/snippets/dynolt-raises-5-mn-in-pre-series-a-round-led-by-transition-vc-12914131"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/dynolt-raises-5-million-in-pre-series-a-led-by-transition-vc"
-        },
-        {
-          "name": "Bharat Fast",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNd05CVlRuN0FPQ2lVbU8wUVpITldQYjc2d2lqOTNwMGppM0xWeVNULTV2bVhRek1odW1TWkxPMnd4cDBqVTZ0MG93cS1HSlZHWTFQRlZhLUFEMENxbGpWY1Y2c3RqN29GMW81ZGhVd3NOYzRWR1lsZDRpWHl4c3l2azVOZEVNVFFLZGY4NTlUbEpjZlZuSGc?oc=5"
-        },
-        {
-          "name": "SiliconIndia",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNOWpUZFg1emdTbFhlTFpjekNPaERWQjFKMmFvaUMzTWhKRDV0RUtkc0NSd1BKX0RfV3c2RlhUdFlKUkltTlpsb2RrOEVUMXNqLXdfSG1hWmowLTF1d0QyeTk4Z25HYWdVMDItQktOOVdiejY5M0RielJKdVZVTFFqZ0lieS1PM3hzVG9TR0tsSkV4MHJGVnUxR0pzWW5lbTN1ZXVoSXh4cVFVUG1TSE05ajVlWmdMcWF1c09fNkt3eUNiZEdXU0tPbThTNy1vMzA?oc=5"
-        },
-        {
-          "name": "Indian Retailer",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdkhMWUF3TGt5V0kyUjNZRFJJaU9NYVF1SWpxYjRZOWZmR2Uzb0lwWFpaeUJ2TWpiSnVSZmo3SFNIc1djUElENGpTWXRBRlptU1hyMFZqc1FxdGZ5WGNQMTA4dFMtRlMwWHgwWV9sYnlmOVU0NE9TeTBqZjdLU2JMYTVYQUUxTUNoLVU4S1FrNTQydUhlVnVEMWxWQlBnQlF1S3YtazM2bTVPbzRtSnJuYkE4QlRoUQ?oc=5"
-        },
-        {
-          "name": "NewsAffinity",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWWVySmtfTDFjRWwxT3p5LVBOaGZkanM3emRWdllMMnNLVEg5SXF1M2M1SWs1TTNMNDJIRE5vRmc0ZXd4OXpVQm9oXzVlOGcxXzNwdVFHazdJeEl6ZXJmdE5NNkYtZl91YnM5cUtxMXA3YWdpcTZERWU3T0Y1Tmp5a3FCd0UxOUtwbUNkakJPdjBtUUJaMS05a1pmaXN1cnZMRDQ0YVlEZkdGRTdaSzgtMTk4OWltYlAyU2Q0enVRNldUbWM?oc=5"
-        }
-      ],
-      "check": false,
-      "added": "2026-12-17"
-    },
-    {
-      "id": "green-aero-2026-12-16",
-      "date": "2026-12-16",
-      "startup": "Green Aero",
-      "website": "",
-      "sector": "Deeptech",
-      "industry": "Aerospace",
-      "stage": "Series A",
-      "amount": "Rs 135.69 crore",
-      "amount_inr_cr": 135.69,
-      "investors": [
-        "Crane Ventures",
-        "3one4 Capital",
-        "pi Ventures",
-        "Antler"
-      ],
-      "lead_investor": "Crane Ventures",
-      "founders": "Prithwish Kundu",
-      "valuation": "Rs 575 Cr",
-      "country": "India",
-      "region": "india",
-      "source": "Entrackr",
-      "source_url": "https://entrackr.com/decoding/decoding-green-aeros-valuation-surges-nearly-6x-to-rs-575-cr-in-series-a-founder-stake-falls-below-50-12915245",
-      "sources": [
-        {
-          "name": "Entrackr",
-          "url": "https://entrackr.com/decoding/decoding-green-aeros-valuation-surges-nearly-6x-to-rs-575-cr-in-series-a-founder-stake-falls-below-50-12915245"
-        },
-        {
-          "name": "Dailyhunt",
-          "url": "https://news.google.com/rss/articles/CBMiiANBVV95cUxPc0ZhaDZQd0hncGVGRG5lNGF5T3dZY1lobnpNVDZzaHFBLTQzeVFxTWt5dkd1WEp4Y04xTmdKUXFpOWVxN0s4UWEwT0U4czlXb1JTbjl2VnJ2ZlVsaWppSGRFeVdNMm52cjdySk8zZ0p2Z3RvV1hXYndmTXpnV3NmNFNuNGZnRG5zWVZ4Mlp3bFVHWEdjRE9ISkRVODFNcmx6RnI5cjdGWU0zLXZaLUUzUUJmTHdoVHp4S2RwSDdjZjRhdWxVRXdTMmlYY0hUM09nV1FaNEZKUjBKc1hQM0M1V3dGZkNfZ0NIYm55ZVBsRHhyM1NpblU1RUVTTWZveE9VZjQ3X1RKeExXYktfbzVoNmJzR3dsZGFCdHlUX1ltTDJhU2xmNUd2aVVGakR4Vl8tRmh1b2pqN2Nvek5oTXVjN2o4NlBFRVlRbm9WVWpLaXlBclZST0FsNWsyYnJUWG0wTXJJdGpOSnBndEVKSlhrVDJhX0lEMlpwamdGMHRVcFl6OG9obWNXNg?oc=5"
-        },
-        {
-          "name": "Education Times",
-          "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQTnF3dUdSNkRpNlBzdVZSSEVUNnV1LVJid3VETHd1dGtETFJtSjdxb3ljUGZzQlgtaDdxUHFGTWRUbXo5UE1hemRnckRiX2hxaTZSTjJfZFVsMGg3RVVnbnR0NFRDZ1B4OUVYSFNtRTFWNFZXRkJscFYxeU11SmhCSl9zYXVHOVN1alZwZEo0VW11SlNueElTbkQ3TWU3TDBCY3pYajVSbjhYUENaZ3pJajdya3ljQWhNSjFKWnBZWExiRy05dHp1RWdCVHFtYXViMGFNNE5wUV9HaDBqYVZmb3gxZGFZdzkxQzU5T3ZXU1VQbTFtTXk3M0h2dVd4eDRLNWctdWY3cDdBaTN5a2VrSVNIR3RiN0lOQW0wZnNDVzZVVVdtTnBreFMyM2ZmTEHSAbQCQVVfeXFMTXpBSi1ld0MxcHEyNkdpNWVpamlRclZEY3Y4RDY2bzR5THZiWW1QZjZmbm9BdzhYZ1NrX2VCWnB1VkF5SG5nUzF5bEU4YzdTLTFVTmZReGMxSlQ0ZVpvMTg3dElIcXBWVXc4LTVPNnJRSVYyUmcyLUU3RWxVcG1kZkNHVExueEowakZ2S2YtSGxvdjdRbEM3X1VQM3NxMDVKc1N1aDhpM012VzdFb19KSWlLSUtRbDEyMERwaEVfOUNLaFJyQVdfWVhOYnhJajJ3ZTNIM2xyZEZUbF8xNWc0a29JQlBFbElEZkd1R3hhVzlheVE4OUtaektwY1VGS280R29kWG9zbm1CQ0tyUGlTQkk1QjJLTDlYTjRFRHJvSEpyeDVuMGdEOFZYcGtsSEcwRDBUVTU?oc=5"
-        },
-        {
-          "name": "Education Times",
-          "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOT2xnLVV1aTdKbTJub1p1OU5LT1RVdEdSTnFhWVZYMFZBMFlDdlhSdWhEb2MtUE9sNllXR2x4TWZNZjlsY1dlLVNDd3h4RndQVl9iSlYyWEZlM25oS2o3QWhnWUJ3OVVUOWRzLW1RdzUwcW1GZml0VW5BNFFrVGY3ZEIyTWoyWXIwelh0SUplcUpSUWRrVVBaWG1ZUjdXU25MMVNCR05WdGJqVjVKOWJnRjBfOHNOZHJQVnRlQk1rbzNEMXB3M3hWa1BVaGx4eEpoWGJzZzNaRndSSDJ3bDYtUXFITmU0WWdtVEYyOGZQQ001d3ZORTA4SUZNWEs4M0FjMUQyRDMtZFU0eEhDaDM0YkRVZFB6Y3VlWEdXZWNmRFlZc0JmRE1LX2xtNllIX0nSAbQCQVVfeXFMTXpBSi1ld0MxcHEyNkdpNWVpamlRclZEY3Y4RDY2bzR5THZiWW1QZjZmbm9BdzhYZ1NrX2VCWnB1VkF5SG5nUzF5bEU4YzdTLTFVTmZReGMxSlQ0ZVpvMTg3dElIcXBWVXc4LTVPNnJRSVYyUmcyLUU3RWxVcG1kZkNHVExueEowakZ2S2YtSGxvdjdRbEM3X1VQM3NxMDVKc1N1aDhpM012VzdFb19KSWlLSUtRbDEyMERwaEVfOUNLaFJyQVdfWVhOYnhJajJ3ZTNIM2xyZEZUbF8xNWc0a29JQlBFbElEZkd1R3hhVzlheVE4OUtaektwY1VGS280R29kWG9zbm1CQ0tyUGlTQkk1QjJLTDlYTjRFRHJvSEpyeDVuMGdEOFZYcGtsSEcwRDBUVTU?oc=5"
-        }
-      ],
-      "check": false,
-      "added": "2026-12-17"
-    },
-    {
-      "id": "spacerelays-2026-12-16",
-      "date": "2026-12-16",
-      "startup": "SpaceRelays",
-      "website": "",
-      "sector": "Deeptech",
-      "industry": "Spacetech hardware prototyping",
-      "stage": "Pre-seed",
-      "amount": "Rs 8.58 Cr",
-      "amount_inr_cr": 8.58,
-      "investors": [
-        "Campus Fund",
-        "Dhruva Space",
-        "Skyroot Aerospace",
-        "Skyroot founders"
-      ],
-      "lead_investor": "Campus Fund",
-      "founders": "",
-      "valuation": "",
-      "country": "India",
-      "region": "india",
-      "source": "Entrackr",
-      "source_url": "https://entrackr.com/snippets/spacerelays-raises-rs-858-cr-in-pre-seed-round-led-by-campus-fund-12914544",
-      "sources": [
-        {
-          "name": "Entrackr",
-          "url": "https://entrackr.com/snippets/spacerelays-raises-rs-858-cr-in-pre-seed-round-led-by-campus-fund-12914544"
-        },
-        {
-          "name": "ET Entrepreneur",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRUxRX2s5SUF5T1M5ZEhNYU4zZnlFY0JldjRaTEtyZjlQeFhWRHRDbHpET3U4TzZDaTNkZUVRMUVlWmszQTBENzZNemxxeVp3Z2MzOFpFdjZRSDZZVWVIdk94bl9aSzhmdG5SZDIydUNpSzM5bDBPdUpWdUxyWFFpb244V1NtaWQ5cHNMNzB6WEdnT3lmN3hKWnZnMWlPaTYtVUZZNXU4WlZQcDNXLVdadHBzZ2drR2pubnRocmRwNW1BVF9YamlYUnFqWW5CNS1I0gHWAUFVX3lxTE5ERTU0bUVQVGJqdGVBeV8xcHFhX3BSdTltYXdMMXdSdG5HYnVmWGhGRDB1czc3Skx2dlhKVUI5bEFRa3k5LUtYcm5ZY2pIMU9MdHNCSUs5eTcwRzBHT29pdjA0SmU3aUhkQzNpODJVTk03QWtnRV9ELU11ejFMcWtiTTFCa2dxbjcyM3RfVFpNYjBIV2JlbldCUEFuRTFYU0hvNnZxcXp4ZkJVYkdMenVCeFN5TExsajFkZXdnakZ3NGpMaUZsUWNRTFFWdlFqR2Z2bF9OX2c?oc=5"
-        },
-        {
-          "name": "SiliconIndia",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMlRKdmRaOHRjQjRqVEFCbHFaQTZjaGhYWUVsOFdvclZlNXZvTnZwelpfQ0h0clNDdjZQVVFQZFpWRy0yak9ZLTB5WXo0bktwMU1GZllMaGV1cDFZT0RrbzgxMksxbzhTdnhjWk84dFVsMWVDcUM0YTdiU2pqVDV1QkdyWTFGZE1lb1dfUXk1eHBTeWgxRkg3eEgzOExubXlLbXRnNTgta01jZzBVWjRBN0laLU1wRDR1Z0o4a2J3QjZ2bU5ST1lNSFNpMy1tQ2did3dKRHUzR2JXNVpm?oc=5"
-        },
-        {
-          "name": "Rediff.com",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbXF1ZGhuMnpqT1ZvdW9mMk1oLXp3Y3lqNGpnNjMtMGFPZHZiZmpiMzF0MG55d3hBUDVfWjBobXUteEtJT2tST2JHT3EyNnQ2dXlsaUgtXzhDV3RTR0tsNmprd0UydXlzNlJMVzJKRUpqNHpCT09VS2U1TllkN3Rqc3dFODZRcGxZTThLNWROQ3VvZkF6SE5rUXR5a2lzZ9IBoAFBVV95cUxQbjBKOGhnMEVhd2RmeGEtVTlXSTB3bDNfYzlqd2M2QW83NmYxcWtjcldlTmw2TmhuXy1tN1NGamhrLU4xcERxUE81RHdRTV9BX3czY3NSTHVGS3ZySms2bk5VT2JxUlZYNVlQUmVmWUVmNzRueHFTTHotNXpRVVZad1VjcEpLY3dDYmxLcUZKaTFESjRudHV4Vk5LTDF3NHlr?oc=5"
-        },
-        {
-          "name": "Bharat Fast",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUlYtQnZ0czdNUW4zLURDZjh3RFBub3cycU51VUhZOTUxWmVjRkdrMEJBU1lTY19ReXNCY1BsY2N3NWNkV0VOU196QTB3cDhIVHNEbnZKenNqcDR1RHktWmFnSHl0Q0hXNElkRnFOd1VJMmw1cmp5LVZWTlNUa2hXSUlYMkt0akYzWXdyQVk4Y0F4Ui1IRkFJUg?oc=5"
-        },
-        {
-          "name": "TICE News",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVEJ6UEdBNEo2S3F6OWlrTWdZY3dOVVdDdjRNVzl5dm9IU0tHRk9JYjNHWEFmSWtuR1NNZVN1WDhiWmkxNzVLOW1kQWF6bi14ZEFDOXNUejRQUjYxWTJNSXlVX0E0N3pRc1lselE0TlFsQjVpOE5meDFULUM1WXBfM2xaWTNLN1pXZGpVNGM5NExKYnQ0dldSWVJQdDBDcy00Y0dLcnRoRG5OcG43M2lz0gGvAUFVX3lxTE9UQnpQR0E0SjZLcXo5aWtNZ1ljd05VV0N2NE1XOXl2b0hTS0dGT0liM0dYQWZJa25HU01lU3VYOGJaaTE3NUs5bWRBYXpuLXhkQUM5c1R6NFBSNjFZMk1JeVVfQTQ3elFzWWx6UTROUWxCNWk4TmZ4MVQtQzVZcF8zbFpZM0s3WldkalU0Yzk0TEpidDR2V1JZUlB0MENzLTRjR0tydGhEbk5wbjczaXM?oc=5"
-        },
-        {
-          "name": "Indian Startup News",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOc3p3azJDTUtjNE5kMC1GSzlOeGlQRDNKLXRXNVIteFRNeFY1ZlEwM2YtVW0xX21BVVlGcFNXZGZOMEQwal9kVHplOXlFaWx0VTVXMzVYNWtaNDBZTWhmdE9BQmJRLXY4R09iUkYzamVadzJmSjVoRXhxZ21YSEhYcDVYMWYwbVVwdUo1Y1RVTU8zODdSUktGRm8wdml0dWlaNnhYVHFYLUE3OEx5VjRteHpKVFNkM0x5QWhNZWtDS0U2ZDljZXJnV0lPRFBiMi04VmtHTG5BRG40a2dTQ2d6WjVB0gHiAUFVX3lxTE5zendrMkNNS2M0TmQwLUZLOU54aVBEM0otdFc1Ui14VE14VjVmUTAzZi1VbTFfbUFVWUZwU1dkZk4wRDBqX2RUemU5eUVpbHRVNVczNVg1a1o0MFlNaGZ0T0FCYlEtdjhHT2JSRjNqZVp3MmZKNWhFeHFnbVhISFhwNVgxZjBtVXB1SjVjVFVNTzM4N1JSS0ZGbzB2aXR1aVo2eFhUcVgtQTc4THlWNG14ekpUU2QzTHlBaE1la0NLRTZkOWNlcmdXSU9EUGIyLThWa0dMbkFEbjRrZ1NDZ3paNUE?oc=5"
-        },
-        {
-          "name": "TechnoSports Media Group",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WU0ZnTWRFUlgwYzJxTGZheGtyYzd4N2JPd0FkRUVqcTc2ZDJyUlVLUjdKNkw4WTNRWElLY1ZzVTY3NTFjd1hMVjZIcXVZcHNkUU8wV0dFY1ppd2VfX1pNUUFCbDAxdnptbUtxOXRMT2ZTaV81RGxQN1d3?oc=5"
-        }
-      ],
-      "check": false,
-      "added": "2026-12-17"
-    },
-    {
-      "id": "kello-2026-12-16",
-      "date": "2026-12-16",
-      "startup": "Kello",
-      "website": "",
-      "sector": "MSME Technology",
-      "industry": "AI recruiting platform",
-      "stage": "Seed",
-      "amount": "$3.71 Mn",
-      "amount_inr_cr": 32.65,
-      "investors": [
-        "Peak XV",
-        "Kunal Shah",
-        "Day Zero Ventures",
-        "Peak XV Partners"
-      ],
-      "lead_investor": "Peak XV",
-      "founders": "",
-      "valuation": "",
-      "country": "India",
-      "region": "india",
-      "source": "Entrackr",
-      "source_url": "https://entrackr.com/snippets/peak-xv-leads-371-mn-seed-round-in-ai-recruiting-startup-kello-12913511",
-      "sources": [
-        {
-          "name": "Entrackr",
-          "url": "https://entrackr.com/snippets/peak-xv-leads-371-mn-seed-round-in-ai-recruiting-startup-kello-12913511"
-        },
-        {
-          "name": "Analytics India Magazine",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxON3FnT0hlcXJEQ0VjYlRadHFGZjVBOXRFTXhXbDBvV0NSLWxZaGNLN3BTR0pGVkh1dkx0eDVTLUtjbnJNUnF4MGFBWlh6UUZyUWQ4OERvOFl6M0dLRHRIMk9YVDVBc2Z2MldGNVNwbExkby1SX045RnNXMTZaTl9FX1FEUEVCdmo3LS1maENXaElRamxrc1F5Q29nMVJGRE1RUW95a2dRX3pxOU5SZ3ZGR3p1VHh1VU9XcGU0?oc=5"
-        },
-        {
-          "name": "SiliconIndia",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPX2RVUGNrSU5MVlMyOTAza0taUjNUcnhrYzA3dkYwdWNJdjNRNFNjcVpaNVVualk3cUVWVklyUVpjUzRBVV9BeG15THRNVzhhVVE2a1cwb2RtaU50MmRVZnR2QktIS3hBcmZoYmEyc2ZGM01vdTRWUEpLSHpoVjRxdFRqVVlyU0lQOHdfVENGWTdnekNnQ2R6RzF1WHJaNV9UZFdjOWpxdk9LSjVMb3I5a0VacTRuajFZbWx6emNJaEFsZFNFZGxSd0tYaXRlMmxoX3JhLWVmbWw0OHlFY0EyeURSbi0wWVBRdW5ZdA?oc=5"
-        },
-        {
-          "name": "Indian Startup Times",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPam5uWFVpRE50TjdwNlJPYmRKRkdNdFVMN01Fb3N6WTEwa2d3cGxMcmtzXzhGTDY3TXBWc3ZNaWpRZ25nUUxtdC00c3laS3pwbVdnb1pZZWhhaXQ2a2RZdFE1dURERU5kb000Wi1EWm5DUE9YTV9oZDhuV1Rkb3RqQ3FBQ0xNSXRwSXJTQUI5ZzNlZ2s0eVVPNTR4NzZzUWJKUDZicmRsOF9lM3FZdjRKbFk2d2xBSGpYcXVyRVF3?oc=5"
-        },
-        {
-          "name": "The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZ3F1bUZhbDN1dFUtaXBocU1rTzhhSk9SdEpyUzVXdlVCUktVUDMyM24xOXk2VVBhcmFSSmJiM3RlNFpocUJXZFVDOXNpZDVzOVlzNkt4VkhlbkN6V2FRUjlvWE9sV3cyR2VXWXJrU24wTUNFR21leXc0LTlqRTR3bEljQWtQRXczaDMyaFQxWTRORXRoNWFCLXdMRVNkX1RFQTI4bFdxdml5T1p2aFN3TEtYZGNtd3FVQVRBLUpleWdoTUZVdEFtdGpB0gHPAUFVX3lxTE1tRHVBdEtzR3g4QkhjNkoxZjBydnJ3NDN0LVhCdk1aN2pXTVhjbHV2bmpnaDc2MUZOemRnLVRpYnprNUhUZ0pZcG5rSUNsY0dOZ0o5NDdDVEpZMEVzR3lLNVRlSnc0cWpKUkxKQ0dtOEUxZ3lqcWUycHZIZmFQdGhvMFdVRFc2SEthU3lnOGhsNVBRZlU0RXp2SDRQbEpFTmlwZ3VpX1FXMGlab1pWMmNhTmVWb2NCUFdnZDBwek9JUVpaeEJmZnQ3ZFh4amQ0TQ?oc=5"
-        },
-        {
-          "name": "Bharat Fast",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTGhjbVR6RHhVWGVvWW1kUXZONHZ5aXNFOHZNdmNWZmppbHVYYXhlM0FuVmFLU3pYTURkd1RHRzZ1NVpTbjBndnlMa3lwOFhFRTJIa0szZF9hcjFvRGNsMnpPVHlrLXVCcmR1Y25YSFNYbTJRamlwc2JscDZiRkgxNFIzUDNpRlE4N0E2ci02Z3RoQ3ZYREdV?oc=5"
-        },
-        {
-          "name": "Entrackr",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOelpxcEFZRG5Db1k0TFNubG4tX2pSSUM3SHo2NWFmdDZVeDlubHBLVWJ6WUdaR1Vyd241UTA3RDliajd1eHVCMmJQRDk4WkZxRnhMU0lvdlFVbGw2ZHBDVElmMDFfeEVyRVQ4NWFNcWhKVnpEcmI0ZXRNNGJGWXdWWEc1NXZjODZuNGF0ZXJsdk05eWZlOURsU1A1NGRpcmNXTXQ40gGjAUFVX3lxTE56WnFwQVlEbkNvWTRMU25sbi1falJJQzdIejY1YWZ0NlV4OW5scEtVYnpZR1pHVXJ3bjVRMDdEOWJqN3V4dUIyYlBEOThaRnFGeExTSW92UVVsbDZkcENUSWYwMV94RXJFVDg1YU1xaEpWekRyYjRldE00YkZZd1ZYRzU1dmM4Nm40YXRlcmx2TTl5ZmU5RGxTUDU0ZGlyY1dNdDg?oc=5"
-        },
-        {
-          "name": "NewsAffinity",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdVA1TXl3WmhWMjZTVDdXVTg0SHE2UTNRTWpKWTRtWW1kaDNwWmVXdFc2Unh2ZzRFNWtOaEMxOFpscWZVdWN5VG1WdkJRRElLclV4YTJmcHFsVjhTbWgwYWRzRUd3dGVQZ1FjdnFfY0dBdVFELXdWMEIxMnBmdzhKcFVfNlI4YmgzTDd1QXB0bmZ1a1RmbmhvSW1MT1NnWFE?oc=5"
-        }
-      ],
-      "check": false,
-      "added": "2026-12-17"
-    },
-    {
-      "id": "nabhdrishti-2026-12-16",
-      "date": "2026-12-16",
-      "startup": "Nabhdrishti",
-      "website": "",
-      "sector": "Manufacturing",
-      "industry": "Jet engine manufacturing",
-      "stage": "Undisclosed",
-      "amount": "₹77 Crore",
-      "amount_inr_cr": 77.0,
-      "investors": [],
-      "lead_investor": "",
-      "founders": "",
-      "valuation": "",
-      "country": "India",
-      "region": "india",
-      "source": "Manufactur3D",
-      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPREJDZnZJaVdKcDhnME8xaXRPb0pncjAzYkZBXzBYY0c4QllTNVNVUnB4SWlnNUljckpybDVZSEJFQTNmZ1podnQxdDJvLVIxSGtjSVdZTVhyY1FkRUhDQWlPdGJISUZ6NnlPWXBqNXMzdDYtU0NYNWJTeXVIT0tqX2U2Slo?oc=5",
-      "sources": [
-        {
-          "name": "Manufactur3D",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPREJDZnZJaVdKcDhnME8xaXRPb0pncjAzYkZBXzBYY0c4QllTNVNVUnB4SWlnNUljckpybDVZSEJFQTNmZ1podnQxdDJvLVIxSGtjSVdZTVhyY1FkRUhDQWlPdGJISUZ6NnlPWXBqNXMzdDYtU0NYNWJTeXVIT0tqX2U2Slo?oc=5"
-        },
-        {
-          "name": "machinetools.economictimes.indiatimes.com",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPQjlON2ZUeGkxWGN6N2VfYngxem96Q2dsMGIxZno4UzFlYzZlUUZRaWEzQXNJbFB5UTZ2dWVNUG55SEJKNnJ6SHpfYmU3SXd5X3R5OE4zSG5JX09OemVqZ003cmY1Uk5lSkw0bnJvanBfSng1OFM0MHlvVW5lYnBZQ3k5dDVrYktRaXhrbGYzUmlXd0FKYUFPTjZpa2N1NzhrOUFIbkRRblVOQURpa3lCUFFUN0hNX20xTGdMZTV4Rmc2azhkMTl5Sk02RkY5a0pWWDdweW05YVBEclV2c1pKR0RxdTBHY1poVWxLYVNLWk3SAfYBQVVfeXFMTzFKbGdfZmZ4ZTFJR1pRSUs4LTNhMEQ4SWZOYTRnT2pmNnQtZEhDTDAzb2lOcEtMWFRiel9oemNsSEk1cW5EVGJOTkJJcWxrUUdDWjFGdjBieHlJWjFGUGs3WERmQXFqSFB4a1JJUnc1dVBhTXpEWFZCNnFDVFlaeGVqTE5qVEYxMTV2Z1dnbXI4bk9BZlMtV1hvYVpPbEJJQndlWWZtWGtYckRXME5Fak1BdjRvNzBVUU01R0VTZEx3MHE0MHRUV0NzR3lYelVuUUcza0hHWFN5d2d6YTdpUXVpMHBVam9NR0gyWlRfNkhqaU8wX0h3?oc=5"
-        }
-      ],
-      "check": false,
-      "added": "2026-12-17"
-    },
-    {
-      "id": "jj-companies-2026-12-16",
-      "date": "2026-12-16",
-      "startup": "JJ&Companies",
-      "website": "",
-      "sector": "Sustainability",
-      "industry": "Ship fuel supply",
-      "stage": "Series A",
-      "amount": "$3.5M",
-      "amount_inr_cr": 30.8,
-      "investors": [],
-      "lead_investor": "",
-      "founders": "",
-      "valuation": "",
-      "country": "India",
-      "region": "india",
-      "source": "Dealroom",
-      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZWh4M1REcEZ0NHItVkh2aWVhNWdyTUZGem1xcTkzTXBJXzluVDg4cDd5eU01dDFhZnVjcHA4TmZqQmNJLTgzSTNoODBPaXJIVnlIaUxmRGE1NURCaElSUk45OVBhSlpzREkxd2UwdVJkQlBfc2N6TWtGX0YwYnhMY1Z6ZWlOWm96NmV4STgyVUx2ekdIVllzUUJOaGplUQ?oc=5",
-      "sources": [
-        {
-          "name": "Dealroom",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZWh4M1REcEZ0NHItVkh2aWVhNWdyTUZGem1xcTkzTXBJXzluVDg4cDd5eU01dDFhZnVjcHA4TmZqQmNJLTgzSTNoODBPaXJIVnlIaUxmRGE1NURCaElSUk45OVBhSlpzREkxd2UwdVJkQlBfc2N6TWtGX0YwYnhMY1Z6ZWlOWm96NmV4STgyVUx2ekdIVllzUUJOaGplUQ?oc=5"
-        }
-      ],
-      "check": false,
-      "added": "2026-12-17"
-    },
-    {
-      "id": "humanizetech-2026-12-16",
-      "date": "2026-12-16",
-      "startup": "humanizetech.ai",
-      "website": "humanizetech.ai",
-      "sector": "Deeptech",
-      "industry": "Enterprise AI software",
-      "stage": "Seed",
-      "amount": "₹25 Cr",
-      "amount_inr_cr": 25.0,
-      "investors": [
-        "IAN Alpha Fund",
-        "IAN Angel Fund",
-        "IAN Funds"
-      ],
-      "lead_investor": "IAN Alpha Fund",
-      "founders": "",
-      "valuation": "",
-      "country": "India",
-      "region": "india",
-      "source": "Inc42",
-      "source_url": "https://inc42.com/buzz/ex-tech-mahindra-execs-ai-venture-humanizetech-ai-bags-%e2%82%b925-cr/",
-      "sources": [
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/ex-tech-mahindra-execs-ai-venture-humanizetech-ai-bags-%e2%82%b925-cr/"
-        },
-        {
-          "name": "Inc42",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMlBPVEdFcmlfRkxZS1VQSHBRWENqUHI0MFpCZ1RqRlFsdHg1MDRyQlhXbkVFQjQzYWMyZEVFd0xwalJIZEJxOHdBeGJGUl91dVZGS0NOVnpPRWMtbFF2RzVHUXplVDZwYXpraTJhZ3JLcWZVTlY3T0RGMl9FN0RyNjlxcWhnQkVOZXVTekxQVF91YTRPQzVmaQ?oc=5"
-        },
-        {
-          "name": "Entrackr",
-          "url": "https://entrackr.com/snippets/ian-alpha-fund-invests-rs-25-cr-in-enterprise-ai-startup-humanizetechai-12910822"
-        },
-        {
-          "name": "Indian Startup Times",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPLVNwRXowMWRRU3pVazlpSC1LOVNCYnlIQTM5U21xeW9iSnRxeXBWVmRKZEQ3T0V2RWEtaV9GaW0xS05tUkd4OTBtVTY2SFpaQTJ2WDQ3c3ZWWXRJbFVyRFVYLXVjZ3VNOWVnVjczY0U1YTFlUElsTE1Bekx1aS1fZG1rcmh0TEFJUkFWV1lOM3k5ZUE1Yk1sTmVycktrYk1RNlRjZkRMOVF3eXNRWmdDVlZzcGNyS2VybkVySlZYVVNkZlo0dE9relMyZXlqZTk2Sy02LXhBbw?oc=5"
-        },
-        {
-          "name": "AiThority",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPTFFBMHBsZVdEekctRGNpZFBaVzdiaUVlbkdacFh1eG4xVUVmcHVNMGdseWtTa1RnaFFxbTRYaEZhNEYzRURoc2NzT0JDbUNFZEZEUjdub1VqVEdRTFY0MThKalNpUzQ0ZFNlV0RTRlZtOE01Y1E1MU9rbFhhbFo5eDNSVHFtNURyaWRHYjhYRHB6WU5sOG5YUnhiUm5WV2tOZ2VJOHpOT3liUm5lTWo1YmRYRWhHQk1SdHdRWFF1QVhscFpBbXhLZ2hpMGpaNmRLM0FiLWJuRHZkLWpYWXE1dllsSi1zcG4yWnhaR1B5c0t5anM?oc=5"
-        },
-        {
-          "name": "Indianweb2.com",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNHdwRzI4WTZtellVeGY2UnZCdVhhd1I4U1dWdzJYT1dDUXBySk1KYnZNUTNaM0RUb2EtalRWZDJTSTJ4cGhiUmZIS01rNEoxV3c5eHFVV2FTOUd2MllPaFFXR1o5VGtxdXJCMFc1WVV5SGZtUEJHLUFyeC1WS29rZjlZSEJxdw?oc=5"
-        },
-        {
-          "name": "AI Funding Tracker",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1UcVFfSlUyMGNYY0UyWVhxaXBic1BrdTF4SmlSRkd6MG9xUXAxOU1qR3V6al9rTFdmYWJmSTBVTC03TERRN0kyT2JnM2phLUw4MmN1QWh5RzBMT1owVWx6cHZQbw?oc=5"
-        },
-        {
-          "name": "Entrepreneur India",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUkhSNW9TeGxOZFo0UEJhYmxHZW1JVEtTTTBXeFhpOEFabHFkSkZUR2ZuaGJrOXpqSmpzY0lvNmQyamZERnNMTmxqb1Z3VzFvSUlfMEh5ZFg5X1JOWWdnTXJjTzFpeUh6UlU2ZkZ5SVBYTWpMUnFnUE9qOGdpNjZ1ZGZONlRfbE93d09ZMDlSRTEwSlVvTzdVTzhYQU51cmRXWlYwR1cyT0RuZ1VlWnk2MjdaVWhRZmc4MlpwSFRXTDJ1cU5pSGd1LVRJelgydlZhY1RpSnFodVc?oc=5"
-        }
-      ],
-      "check": false,
-      "added": "2026-12-16"
     }
   ]
 }
