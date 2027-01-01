@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "89f34e023a9b",
+      "date": "2026-12-31",
+      "published": "2026-12-31T10:11:22+00:00",
+      "title": "IIT Kharagpur, West Bengal Government Plan To Fund AI Startups Under Bengal Innovates",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWHBfeEtzeGNfZFVvbU1STEZsYzNCMERHdlJTNTFackhld2lUVnpycVRqSVpWTkZKaUltRWpHNnBCNUhOOEJwcURFSjA0cjROVF9GazBPVDBGenpZNlNpMFN5NldWM1RmZVppV2hmOXRlcllvTkVOZXZTVzFyb2J6NmVHMXBFeFdibGxtaUZOUHUwQ2JIZUt4UNIBmAFBVV95cUxOWHBfeEtzeGNfZFVvbU1STEZsYzNCMERHdlJTNTFackhld2lUVnpycVRqSVpWTkZKaUltRWpHNnBCNUhOOEJwcURFSjA0cjROVF9GazBPVDBGenpZNlNpMFN5NldWM1RmZVppV2hmOXRlcllvTkVOZXZTVzFyb2J6NmVHMXBFeFdibGxtaUZOUHUwQ2JIZUt4UA?oc=5",
+      "source": "IIT Kharagpur STEP",
+      "publisher": "CIOL",
+      "region": "india",
+      "sectors": [],
+      "kind": "incubator"
+    },
+    {
       "id": "a12f92649e82",
       "date": "2026-12-30",
       "published": "2026-12-30T14:10:12+00:00",
@@ -24,6 +36,20 @@
       "publisher": "ThePrint",
       "region": "india",
       "sectors": [],
+      "kind": "incubator"
+    },
+    {
+      "id": "b7348ba7553e",
+      "date": "2026-12-30",
+      "published": "2026-12-30T08:11:00+00:00",
+      "title": "Paras Defence (NSE:PARAS) Signs MoU to Launch Rs 10 Crore Defence Innovation Fund with BITS Pilani Hyderabad",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNYzlMQ3lqZld5MXdHUUVlM2xxUmlRX0FGUEZuQ19sTWwwcHdiR0U2SE4yLTFxMHJUdVdKbDFuRXhxZ3loODRMSkhRLUhMbEUyVHNhY0RMZThZX2N2dWhTd185N1RkSU9FRUY2SWFSRVAwckJaZTFvc3h3WHA2NW9NbWNFamJTWEk3Umt5WWMtcU9sYlFjdkRDRXhpQWNJS1AtVjBXTjh5aXJnOVFqMGU3STJIenM2YVllT2VXVnJ3MjJvTnFBV2V0Y0xjNmdjREljRThpRW5KVE5iUmtGNkJrQ3BtRS1KSVk?oc=5",
+      "source": "BITS Pilani PIEDS",
+      "publisher": "Kalkine Media",
+      "region": "india",
+      "sectors": [
+        "Manufacturing"
+      ],
       "kind": "incubator"
     },
     {
@@ -620,123 +646,6 @@
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNSmxJb0N1Tl9vcVQ3bmdzOVdnRDFCMkxzcExlLUZJX3dLQ1g1MzQySzBhbG9EZU9CRXFtWFpoTFZsaHRkamZWRVlfOHl5aEtldzh1V1dTS0lHR3dHdEdaWjJEMkUydzdXd0YwWG5iMHkzMHJ3QlVIVDdRaHlSd2JNbXRwTHdjOVlSNUVvbUs1QktVQUpfd3dkQUw2eU5GTl93T3RFUzJBbzdSZWFqTER5REVwMk11eVBsLXI4ZXh3Vk1wd0J3X2dOdldZNmNfaWhrT3prR1M4UDBiLUI1Yk0zSjFlVFVxTkpLbUQ5QU1hcHN3Zw?oc=5",
       "source": "RDI Fund",
       "publisher": "HedgeCo.Net",
-      "region": "india",
-      "sectors": [],
-      "kind": "grant"
-    },
-    {
-      "id": "9a135a39a696",
-      "date": "2026-12-18",
-      "published": "2026-12-18T16:31:30+00:00",
-      "title": "IIT Madras has teamed up with Vertiv to bring 3D printing and digital manufacturing training to around 5,000 high school students across 150 schools in Kerala’s Idukki district over the next three years. The initiative aims to create livelihood opportunities and eq",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5YTmZnS3pVRHhVT0ZtQnpHMVRPakFXUkxGYjdoc2RBZk1oZU93U0RuRW9DUDhBLTJidm9ETFpONURoT1Q3MmlsVWRDMkpMSWJ2UXc?oc=5",
-      "source": "IIT Madras Incubation Cell",
-      "publisher": "Instagram",
-      "region": "india",
-      "sectors": [
-        "Manufacturing",
-        "Education"
-      ],
-      "kind": "incubator"
-    },
-    {
-      "id": "f0cee4e254c0",
-      "date": "2026-12-18",
-      "published": "2026-12-18T15:44:47+00:00",
-      "title": "Vertiv And IIT Madras Partner To Build A Rural Digital Manufacturing And Entrepreneurship Ecosystem In Kerala",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNLW9MMThVRlJQTTJDUDdpMDhITzJza1dXbUJFU0dDSElBaTM4N09FWm0za2hxYnBEeWdKOVZLUGNWd0ZhazROd252N3Jocm9Qdk1HRDJwSmVMeExVLUFCWGNGRC1ILUZtemRXYjAzUmo4MXZWNkFUTmxYVmRja0x1Um9EZlZ6ZmZSQU4yMlVnSHhuWmdpZVJUMVBOZWV5OEROUERpTVl3Z3VrUzRoLVBkdkZyVGdIZS12Z0ZuUjVjWGo3eGw5LUs0V2w2WlFmLUU0R1BGUnMzdUlZSEtSM2ZyVTgzU254a1FWN3ZaLXh0MW5TZnZKQ2tr0gH8AUFVX3lxTE9RMlY3cHJPdkJlQlV1TWdBbHZpWVUxRkhwUDlrRTN5dDV1Q3JyeWVoa09zQjNXNnotX2liZ3c1ZklhX0JEXzFUNEQ5ck1PVlhrRnBXYjY4bDhFT21BMVhFVzB2UnRrczh1TXRBSkFWOXAyVHpnRzM0TTZLWWlmck9IeGpqVGxkMDhKcm5LbU5CallMTW56b0FsUXJUcXhld3JKdC1SV1VyaXF5Z2I4cDFJSVZ6M0ptYUdOWTJVOFNPTkdDOXpyRjREOUhEcWVUclphZ0NURWh0OHY2bmRtTFhsMGhxX0VqMlQySlhOQUFrY2J4d0RFOS1BSW5DMg?oc=5",
-      "source": "IIT Madras Incubation Cell",
-      "publisher": "ETV Bharat",
-      "region": "india",
-      "sectors": [
-        "Manufacturing"
-      ],
-      "kind": "incubator"
-    },
-    {
-      "id": "1461fbf520c8",
-      "date": "2026-12-18",
-      "published": "2026-12-18T13:55:00+00:00",
-      "title": "Atomberg Technologies Goes Public, Becomes Third Deep-Tech IPO from IIT Bombay’s SINE Ecosystem",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUFZzcmRuNEFnbDFwYmdRQW1TLXE4WkdweWNDdWNQS2MyYlJMT2hqSTk1enZsVlFLVVhGMzNFYU9RbkZ4YXpMeDlRdWNfMmd6LUxsYWVzUU5lajZYckVDWE9hQ0pyV29tS19PRHVST2NFWWxnTXVGZWRrV1JYYW9CQ2Q3b2dmcUxvaWx6ZTdfMGdJSjZrX0lRTWFwaVdrVXlyZDRhOHQ2RUNfOU5aWGJKS1RCRHZzVVU?oc=5",
-      "source": "SINE IIT Bombay",
-      "publisher": "PSU Connect",
-      "region": "india",
-      "sectors": [],
-      "kind": "incubator"
-    },
-    {
-      "id": "168d649e2c15",
-      "date": "2026-12-18",
-      "published": "2026-12-18T11:49:37+00:00",
-      "title": "CIE-IIITH Hosts Winter 2026 Demo Day: Fourteen Deep-Tech Startups Showcase Innovations to Investors",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYzdmaFRmbzdXcXd1cDBCN0ZNemk1WEhPV25CUmFfOHZzQUFPejhyNnBnZjlPUF9fQzEyWm00R1BVVDZJeFI5VWExNWVmSHktdmJMU2M2eng2QzZ4LWNKcjZaLUxiZHNrNW51TEJIbzVRdzg1YlU5QkRQeXFUclNoNEZabTBuejhrWnFKaTd0Z3Z1enczSXpGeEU1bHFkdktRaW1mS2lHZV9QSzN5ZHgtM0NqTHRoRXN3NW9rTE1wUGVZT3ZmX0NPaXFIZ3lIenM?oc=5",
-      "source": "Demo days India",
-      "publisher": "Cityairnews",
-      "region": "india",
-      "sectors": [],
-      "kind": "accelerator"
-    },
-    {
-      "id": "629932958358",
-      "date": "2026-12-18",
-      "published": "2026-12-18T09:10:25+00:00",
-      "title": "IIT Bombay startup Atomberg makes stock market debut at 31% premium over IPO price | Business News",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeW5jbkhyTWVCdE9IY1NCWklseHpkQTJmZkFFMW5EQ3BBaWhkd0RTdC1zREhIbVFrVUsxYTZVTHlRRkJ6YkhIWl9PNE9jNTYwelowbE1pTGEzM2NSV2p3eTVGbF84NkY0cVQ5MFcwSmFKU09VWjZDS1JvNGd5clVkV1ItYW5yN0k3SnR2VnI2QlV2S3RMYm03UnR5UTFtTDA1WTFaT0JXenNGNWw3bHlQY1hxZ2dENTRFM0s4emF0cW9neXJqWVJQQVZJZUZkQ3hjeXpBSnFLZ202cUxy0gHiAUFVX3lxTFBmaE9yemNWX2F5Q2JDb1JtUURmaGRFQ2wtU1ZXbTFUb3QxVFdSYzFrWW12N01udlNIdC1NYWZYNTJWM09NaEVCS0dfb3dlN0xHejVoeUtwdXFCSnlzdU5iSG5fTE9feVJrYXU4V19qcXBvQ1V2U1NKeVB1dnhuMnlPc0ROU0RDRzlTYnZyVVdqclF0NVBpMGxMOUlrU2k0Yl9JM3NCX05lSHd6LXgwa3NkbVRQMm56RzByRkttY3lvdkN4R2FZZWphN3RSbTE3MUFMRXRGdmZ4R1A1T1lrbE0zUmc?oc=5",
-      "source": "SINE IIT Bombay",
-      "publisher": "Hindustan Times",
-      "region": "india",
-      "sectors": [],
-      "kind": "incubator"
-    },
-    {
-      "id": "7f079cc40166",
-      "date": "2026-12-18",
-      "published": "2026-12-18T09:01:50+00:00",
-      "title": "IIT Madras to host Defence Intelligence Summit 2027: What to expect",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTHFpa0RQRFVrZm82Rk4yUGFpMWVhSkR0cXJkOEplckFHcjQ2QUFIXy1HSGdOQTRkNDlGeWRrdXBUaUcyOEtKNDhVMHFCNUpFenBZbmRjT3FnSHVEdW85RWt0aVJRcjhrRFBxYS13aTQ4WlFhM18zbUhXSU0yaUlmdnhQclB1WVRJWmc?oc=5",
-      "source": "IIT Madras Incubation Cell",
-      "publisher": "YourStory.com",
-      "region": "india",
-      "sectors": [
-        "Manufacturing"
-      ],
-      "kind": "incubator"
-    },
-    {
-      "id": "52fc242bfa31",
-      "date": "2026-12-18",
-      "published": "2026-12-18T07:08:59+00:00",
-      "title": "Two IIT Bombay graduates, Manoj Kumar Meena and Sibabrata Das, took their consumer appliances company, Atomberg Technologies, public on Friday, December 18, with its shares listing at Rs 166 on the NSE, a 31% premium over the IPO price of Rs 127.",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rXzNxQ0c1RlNhUEdmQVZWaGdyRDJLWnNTVXdnSWNOUC1VTHF5QTdDT2FTcG5qWnVMNjg3NXhORWZQbnJueUxEcTV2SEh4MEkxdDd0X2pB?oc=5",
-      "source": "SINE IIT Bombay",
-      "publisher": "Instagram",
-      "region": "india",
-      "sectors": [
-        "Consumer"
-      ],
-      "kind": "incubator"
-    },
-    {
-      "id": "ef7fae809b55",
-      "date": "2026-12-18",
-      "published": "2026-12-18T05:34:45+00:00",
-      "title": "From Y Combinator to Hub71: The ideas shaping Delhi’s start-up policy",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNT0xQb3dQZlg4czFyZGdmYi1HUldiR3JYVmpXLVRkUGdCN05PbjlPTDlXdUZGWEFjWktGSWFySHFIZkxiSGhfOFV5OUxJU2NvVGR1QU04V0dQR2g1ZlloSTgxNWpib1BjODRhOHE5NTBDMTVOU0dxeHpXbUNLMXc0aDhxWFhqOGRmQnljYXhJMmExNW1WZDJzNHdaaDZkVko1YzVFeXhOelVaaUVKZGUyd21R0gG4AUFVX3lxTE9mUEhtaU5XSkduemtVNmMzNE02NmJNNFM1ckJpdVpmT1FDbGFLSmhlM3RFN2ptZzlzVlpULVVmQngxWjVmZ28xMWtndVhLUVRfTDNfMkRLdUZDd1F1Tl9tTHFFd3p1WF9QLWR2bXRDV3RRZmI5c3hxMms1ejBBVkMwVHFKMl9YMGhWdzNVSUFEWDU4emFkbExqN0t2V004WnlYSEtleXl3bTRJM2RxNkZVR2V6UDVrV0k?oc=5",
-      "source": "Y Combinator India",
-      "publisher": "The Indian Express",
-      "region": "india",
-      "sectors": [],
-      "kind": "accelerator"
-    },
-    {
-      "id": "1f3b7df9b5d3",
-      "date": "2026-12-18",
-      "published": "2026-12-18T00:30:00+00:00",
-      "title": "Blume Ventures closes fifth flagship fund at $260 million, boosted by government-backed RDI Fund",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOb3VaLVJTd2NCRlpUZEF3RWV3UUhYR3prRWtMRU54QmVmTFZQTjVNeDByaVI0QXhwVVI4emRTWmxaTWZqNGRDUDdpeTlVVEVWbURoSktmemFHTk5nZEx5WVJNd1JpRThqRDBrMzVDQ2FPVzNGRkh3WnFOYUlraEE3QklpOUlBM0RvVzhYeXphdmdrUllkVEljRndUUXBCTmNSWG56bDYyanJpaWlia0tmT3VNOGlwQ0lCeXdocmRrczZCdDRKcUx2ckxQTi1qZU01SC1vM1E5ZnNrLUs3Z2NXRVN2RmNjM3h5dzdMUmNuRXF4aFXSAfgBQVVfeXFMTU9EdHN2aXZQUWtVM0NIeS1BZURiWGRpQ0o1R0NIbjNaRFctMnM1Uy1FZzVxbDlUNTh2MFhWdXRCSU0xNGxLanRaYUNURHpFdl9CcDROeU0xbFlDdVRndUFGbGs5d19qbHoweWF4a0tOWXlndWZkZFZldG96YXIxcnZseUsxdVJja0F4NnkyVkdnOVBZYUtDTzFzU21JYnptc044SXBmNXVRYWI0TTZqM29WS1FkWllBS0V6bXIxX2ZXWjNHZHZKcFMyMnpXdzRsSzNmT1luRnM5RVhmYkZwcDhDZlgwSjdtRG82MzY5ZEEzbTE5NXliZjA?oc=5",
-      "source": "RDI Fund",
-      "publisher": "The Economic Times",
       "region": "india",
       "sectors": [],
       "kind": "grant"

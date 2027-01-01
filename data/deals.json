@@ -2,6 +2,100 @@
   "schema": 1,
   "deals": [
     {
+      "id": "drivers4me-2026-12-31",
+      "date": "2026-12-31",
+      "startup": "Drivers4Me",
+      "website": "",
+      "sector": "Consumer",
+      "industry": "Driver booking platform",
+      "stage": "Pre-Series A",
+      "amount": "$2 Mn",
+      "amount_inr_cr": 17.6,
+      "investors": [],
+      "lead_investor": "",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "Inc42",
+      "source_url": "https://inc42.com/buzz/exclusive-drivers4me-raises-2-mn-to-scale-driver-booking-platform/",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/exclusive-drivers4me-raises-2-mn-to-scale-driver-booking-platform/"
+        },
+        {
+          "name": "Bharat Fast",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQN2JsS0hkTWVlYmxZa0NKMHIzLW1QT3hfNEM3RUFjSllSR1IxZ085eHUwbExSSDluWHF1SWcyQWVnQ1hVQWQ3UnFmS1VhT1J1UVpjYjZTQUIwR1Z3czN1RWItUU5FMGJXV2dGVjRXd2JGMFRleHFNNGpPdDFiY3pxYmVRdmpjWm1XT015MkNTcUl1eVZ1dFJSRw?oc=5"
+        },
+        {
+          "name": "Equitypandit",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcVctc0pFZmhiMTdWaDNTU0FzTlE4Q3Iyc1RvTUh6NHNaS1JKWjk4VV9XTTBIY1ZuY2xtMnBTNG8xRlFvOEJpS29FamdPRkJpb3JKc3NBXzNLTGNra0x0NGVsRmltc19hSWZZbzFqZzVtUHd3d003OXBoWVJvQTFHX2d6NzJlMTRBcWU1NDFLWDZnclE?oc=5"
+        }
+      ],
+      "check": false,
+      "added": "2027-01-01"
+    },
+    {
+      "id": "procmart-2026-12-31",
+      "date": "2026-12-31",
+      "startup": "ProcMart",
+      "website": "",
+      "sector": "MSME Technology",
+      "industry": "B2B procurement marketplace",
+      "stage": "Undisclosed",
+      "amount": "Rs 50 Cr",
+      "amount_inr_cr": 50.0,
+      "investors": [
+        "Fundamentum",
+        "Alteria Capital"
+      ],
+      "lead_investor": "",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "Entrackr",
+      "source_url": "https://entrackr.com/exclusive/exclusive-procmart-raises-rs-50-cr-from-fundamentum-and-alteria-capital-12968138",
+      "sources": [
+        {
+          "name": "Entrackr",
+          "url": "https://entrackr.com/exclusive/exclusive-procmart-raises-rs-50-cr-from-fundamentum-and-alteria-capital-12968138"
+        }
+      ],
+      "check": false,
+      "added": "2027-01-01"
+    },
+    {
+      "id": "auxoai-2026-12-31",
+      "date": "2026-12-31",
+      "startup": "AuxoAI",
+      "website": "",
+      "sector": "Deeptech",
+      "industry": "Forward deployed AI platform",
+      "stage": "Series A",
+      "amount": "$20.7 Mn",
+      "amount_inr_cr": 182.16,
+      "investors": [
+        "NTTVC"
+      ],
+      "lead_investor": "NTTVC",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "Dailyhunt",
+      "source_url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPMm1UV3dvX3lUMnJCQkE3TXVyY29jbXhZbzV1VUFGWFRMU2hTZ1FxQmgwQVVLenNhcVJuSHRRSW8tVlR5bHZyNTVaanZfU0p1U3VXbldyYk5WU2ZqZnVqaklxb0F5WDJ4MzRtdHpoU0J6TkpCYWN0bnhXc2Rnb2plRkt2Rlp4ZUhEaDU4SndSTTFCTFBaLTFlMWxUYTJkU1pldUFwXzVCR2lBRjBqTkNCNXBJZHdjeGNEblpha2h6dEFYNFhrSVR6ZlBMQ0ltVHU3d1ZlQ1lkRnljYlpjYzJVbElMTkFnMUc5NmI5TExCLWo4Vkx0aHhvUXAxS0JXdzJfeHc?oc=5",
+      "sources": [
+        {
+          "name": "Dailyhunt",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPMm1UV3dvX3lUMnJCQkE3TXVyY29jbXhZbzV1VUFGWFRMU2hTZ1FxQmgwQVVLenNhcVJuSHRRSW8tVlR5bHZyNTVaanZfU0p1U3VXbldyYk5WU2ZqZnVqaklxb0F5WDJ4MzRtdHpoU0J6TkpCYWN0bnhXc2Rnb2plRkt2Rlp4ZUhEaDU4SndSTTFCTFBaLTFlMWxUYTJkU1pldUFwXzVCR2lBRjBqTkNCNXBJZHdjeGNEblpha2h6dEFYNFhrSVR6ZlBMQ0ltVHU3d1ZlQ1lkRnljYlpjYzJVbElMTkFnMUc5NmI5TExCLWo4Vkx0aHhvUXAxS0JXdzJfeHc?oc=5"
+        }
+      ],
+      "check": false,
+      "added": "2027-01-01"
+    },
+    {
       "id": "dvar-ai-2026-12-30",
       "date": "2026-12-30",
       "startup": "Dvar AI",
@@ -70,10 +164,41 @@
         {
           "name": "Dealroom",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYmgtQ0tRZlBJYUtDUG1FaWV1M2w5R3VlM1ZJSUdwUlBiR2FlcXlmVzdCbE0tN1dYN1h5Zkw3NU5Pc0VmcmlIeDZJTlVJcmVsZm9DWFJ2MG9CN1FjRUNOaWk5WTA2ZUJvanh3NmI4bmJYZThobHhrQkRyU2lLOG5VbVEtcFpicHUxNGZpR1ZWbVJfSzF1?oc=5"
+        },
+        {
+          "name": "The Hans India",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOcDlpT3VPU2RUc1I3YjdmR3ZmRV84RFd4QU95TkR0VW5rU3ZCaWtSUTBmNWI5RFJUWHdLNTRQU2JPdGxzY2lQRTBhRzJEM2N3MFNKbTh0YV9TUXcwRnFhRmZINVg2aEZJN0FVTTh6eXpJdGVfT18tazFza3E1czBRWHhxVFJyM0VZS3FfLTBQd2ZzR09lam0ta0JOZk9OOEJOeFAxRDVRNWdhcVN0Tm02b0xlUFBEdWxJTDZ0ZGRGeWdxcnZabExtUXVBNGRwZ0JoWW9yYkFHNnZySENCTkJzUWlRTkFHcDVsZWFnbWY3X1l2Z9IB9wFBVV95cUxOczlPM1BhOXMycGFONU1vcmFFTC12c0M3djZJUGtpcXJoeWpVSk81WnVUZmI3WlprQnVWRVh6dGZTSmhuMWdfM3JsREZpZzdNblMzbTZUb01EdXNvLWFNSmUxX1Z2Y0VQUGNPTk1WV05wbEtoazlZUEgyOGdTVml3bnk3OVlIRUVRMUZzWFRCZWpNVFBTbU8wMmtLQTRQanJIZVJ6VktsTHVSRHMzWlJ5ekJ2NTJWYlM2ZE5UM0V1U19BcmJBVUZWd3hKUHdIa05CNng2Q2lVQXFqSm8wblR3NnN6ODYzaGZTc3RBbVV3elRka3Y5TDBR?oc=5"
         }
       ],
       "check": false,
       "added": "2026-12-31"
+    },
+    {
+      "id": "sarvam-ai-2026-12-29",
+      "date": "2026-12-29",
+      "startup": "Sarvam AI",
+      "website": "",
+      "sector": "Deeptech",
+      "industry": "Deeptech AI",
+      "stage": "Grant",
+      "amount": "$26.9M",
+      "amount_inr_cr": 236.72,
+      "investors": [],
+      "lead_investor": "",
+      "founders": "",
+      "valuation": "",
+      "country": "India",
+      "region": "india",
+      "source": "Dealroom",
+      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOT1pyTVZURG9TZWlnNzh6bmk3am43NFlIbzAyRUQ2emktQkhXR1h5ZHJDMHRvVDNTRXdKZURCRlF6SldHT2hLQXNYeXR1VTlHWFFqQ3VzRjhtSWxWakwyWjdQWlZMNlNBWkg0VzJLWWZLSnl4bEdkTFUtRHI3RkgtSUFkamVoZFpMVEFYajVTcHlfbFBmOWVSNw?oc=5",
+      "sources": [
+        {
+          "name": "Dealroom",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOT1pyTVZURG9TZWlnNzh6bmk3am43NFlIbzAyRUQ2emktQkhXR1h5ZHJDMHRvVDNTRXdKZURCRlF6SldHT2hLQXNYeXR1VTlHWFFqQ3VzRjhtSWxWakwyWjdQWlZMNlNBWkg0VzJLWWZLSnl4bEdkTFUtRHI3RkgtSUFkamVoZFpMVEFYajVTcHlfbFBmOWVSNw?oc=5"
+        }
+      ],
+      "check": false,
+      "added": "2027-01-01"
     },
     {
       "id": "urban-harvest-2026-12-29",
@@ -788,6 +913,10 @@
         {
           "name": "ET Chemicals",
           "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPSEM5V2dvMEd5eTFUR3JSdjR3Tzdhc1RtdjIzbWdQZmJ4WWVQSjBsRTA4VThkLTNVSHZOcXlFemhGZF9QMWdfZzNHblNJNkRiLWl5TVl4cVY0bWJYT1g3YUg1SFNvX0RwTnpyWmtWZzgwVWo5VmhhclZfTVF3ZzY1RnVBMGo1UlUxRUV6UTU0OEFLbUVXdFY4R3BIQ3pjWW9OVUNQUHBfZHU2OVM0R1E5QnBITTFhbXFGOXhobTJUeWZTOWg4blVLTGRwckNwLVM1R0pLZnI4LWp0dGg4YnVtNEZzNUdYVWxOM09xTlJIOTJRaFUycXltd0txOENfRHY3STRoOG44OFIzUdIBjwJBVV95cUxPc2ZGN0pPbUYtRzg5MFBhcTNxdGRoZW5FMmI0bEtLS1I3Z2VqbklKRnJteGd4S1REWjVtbHFmRkFSd0c4Vzd4ZDZ0el9iWWJLRGR0SzhiWWNjTVhqX3ptd2hXeUlCTExDMDNael9MNU9ubnNPMHg0RWlRS19jSHFPcUtNejBvMGYxdUlKQ3hwWHYxdTdZZzFPUU9FSVBlUlM1YU1ocHYzZmtyYkxucGhkaFpRV0ZCODBVaTNHUTVVXzZranduRURLN1hvWlpwWGNjTlFPWlN4c2dPdzQ1ZXVpSkJ4YVdQVlRaQl9IZi1ZaUQ1YnkzWXFrSUtnMXc5SnVyUFlvZFBOQzlyYmJXalh3?oc=5"
+        },
+        {
+          "name": "Indian Retailer",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT213WDlZTUM1LUNYbTRyeGR2d2U4TTBtb1ZtRFdBb0dFRU1QUl9vMHl3UVN2V1VLU2lhbjdnZEdWZnVpQ2kwWDNVYk9wTmtTR2NleGJqY2FYUmFNSVFDWTEwSTAxTnJ5Y1ZpazhrM0s2WnhRMDBYcE11R0J5ai1RRFhfQ3dwWURiRDgwUGZ0eERwajVwQWJQMWlfVnBBc1FYSHUtZEJITjlGVXR2aDNqd3hQZVRWTkRnX3pz?oc=5"
         }
       ],
       "check": false,
@@ -1408,186 +1537,6 @@
       ],
       "check": false,
       "added": "2026-12-20"
-    },
-    {
-      "id": "baaz-2026-12-18",
-      "date": "2026-12-18",
-      "startup": "Baaz",
-      "website": "",
-      "sector": "Other",
-      "industry": "",
-      "stage": "Series B",
-      "amount": "$5M",
-      "amount_inr_cr": 44.0,
-      "investors": [
-        "BIG Capital",
-        "Rapido's Sanka"
-      ],
-      "lead_investor": "",
-      "founders": "",
-      "valuation": "",
-      "country": "India",
-      "region": "india",
-      "source": "Know Startup",
-      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeXJvR0ZlajFQbk1PT25DWlVQU3JuRElVTlU1NEg0MVdJWXMxMWJmbTA0QkRCVTFBY1Voa1pmdEFYQzdscmJRcXVWSmg2MUlvdlQ0NFUxNHNhLWFaUUZ2YTV4SGlXWVZLWXhtSkp4NXRTVll2TmFKU1JnSm9hUVRRY0FCaXBPTzd0Mlp3S3d1bw?oc=5",
-      "sources": [
-        {
-          "name": "Know Startup",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeXJvR0ZlajFQbk1PT25DWlVQU3JuRElVTlU1NEg0MVdJWXMxMWJmbTA0QkRCVTFBY1Voa1pmdEFYQzdscmJRcXVWSmg2MUlvdlQ0NFUxNHNhLWFaUUZ2YTV4SGlXWVZLWXhtSkp4NXRTVll2TmFKU1JnSm9hUVRRY0FCaXBPTzd0Mlp3S3d1bw?oc=5"
-        }
-      ],
-      "check": false,
-      "added": "2026-12-22"
-    },
-    {
-      "id": "prozo-2026-12-18",
-      "date": "2026-12-18",
-      "startup": "Prozo",
-      "website": "",
-      "sector": "MSME Technology",
-      "industry": "Tech-driven supply chain solutions",
-      "stage": "Series C",
-      "amount": "₹330 Cr",
-      "amount_inr_cr": 330.0,
-      "investors": [
-        "L Catterton",
-        "Oister Global"
-      ],
-      "lead_investor": "L Catterton",
-      "founders": "",
-      "valuation": "",
-      "country": "India",
-      "region": "india",
-      "source": "Inc42",
-      "source_url": "https://inc42.com/buzz/supply-chain-startup-prozo-raises-%e2%82%b9330-cr-in-l-catterton-led-round/",
-      "sources": [
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/supply-chain-startup-prozo-raises-%e2%82%b9330-cr-in-l-catterton-led-round/"
-        },
-        {
-          "name": "Entrackr",
-          "url": "https://entrackr.com/news/l-catterton-leads-rs-330-cr-series-c-round-in-supply-chain-startup-prozo-12920489"
-        },
-        {
-          "name": "Entrackr",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM1pMV1ozSnc2d3NuVVZVTTE5TEViVXlCd2Z3RGxNbTJqeWdlMTJrMC0zUnlmZUloYW5wZ01mNzlNSTV2THVLaDAwd1FfNFVZWXZncy1yNTV1T3l6d0djdjByMXhNLVpfYjVsNmtWdWVXZ3B2cUFhRURyelR4eGpCQnRBZ093WXB1WmN4M3prbXowOW9pOVc3Nmw1bC1LSmFKRnFLUUJVUHcxdDDSAasBQVVfeXFMTjNaTFdaM0p3NndzblVWVU0xOUxFYlV5Qndmd0RsTW0yanlnZTEyazAtM1J5ZmVJaGFucGdNZjc5TUk1dkx1S2gwMHdRXzRVWVl2Z3MtcjU1dU95endHY3YwcjF4TS1aX2I1bDZrVnVlV2dwdnFBYUVEcnpUeHhqQkJ0QWdPd1lwdVpjeDN6a216MDlvaTlXNzZsNWwtS0phSkZxS1FCVVB3MXQw?oc=5"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/l-catterton-to-lead-a-rs-330-crore-series-c-funding-round-prozo"
-        },
-        {
-          "name": "Mint Companies",
-          "url": "https://www.livemint.com/companies/news/prozo-raises-rs-330-crore-l-catterton-oister-global-11797572643229.html"
-        },
-        {
-          "name": "Indian Retailer",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSHhyTDJJdjd5TzBGb3FQUTgwdVZwX0lIMVJfZTdGcVBVZUt2MWxnTFdYdnYxeWlIcWFaS05YaHFBU2VLbTBhZ1BfU053WkpVdU1XTnpQUWNkSDZuRFBsaWM2ZDh0cGQ4T1M0VnFWWUZMcWxhdEpnY19GaTU4US11b2NKZm5wZWVuN3RzdFIzODMyazctamxnbEh1OXZ6V1JQMGdJc3k0djFsekF0VEt1Q1MxRm8tbVU?oc=5"
-        }
-      ],
-      "check": false,
-      "added": "2026-12-19"
-    },
-    {
-      "id": "sugar-fit-2026-12-18",
-      "date": "2026-12-18",
-      "startup": "Sugar.fit",
-      "website": "",
-      "sector": "Healthcare",
-      "industry": "Diabetes and obesity care",
-      "stage": "Series B",
-      "amount": "$17 Mn",
-      "amount_inr_cr": 149.6,
-      "investors": [
-        "Bertelsmann India Investments",
-        "Bertelsmann"
-      ],
-      "lead_investor": "Bertelsmann India Investments",
-      "founders": "",
-      "valuation": "",
-      "country": "India",
-      "region": "india",
-      "source": "Inc42",
-      "source_url": "https://inc42.com/buzz/sugar-fit-raises-17-mn-from-bertelsmann-to-expand-diabetes-obesity-care/",
-      "sources": [
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/sugar-fit-raises-17-mn-from-bertelsmann-to-expand-diabetes-obesity-care/"
-        },
-        {
-          "name": "Entrackr",
-          "url": "https://entrackr.com/news/sugarfit-raises-17-mn-in-series-b-round-led-by-bertelsmann-india-12920433"
-        },
-        {
-          "name": "Entrackr",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYXFhVWxjNnJGYmZ6OGNoNE95MmZTMUtibkY2TnEtN1hWNklidElQNjhRdU5uaFdQV1VtTWhLM3MxcDNXZmVqLWNpaGhUMFB6YjBWa1I4S09PLUdVWkdJQzBjTlRvSXNEbzNPZUhWcXZkQjFyMjV6WWZsOTQ0RC1Jcm1NUUM3Nko3b1hET2xXVF9keUo4a09xNUNxa3VKQXNF0gGgAUFVX3lxTE1hcWFVbGM2ckZiZno4Y2g0T3kyZlMxS2JuRjZOcS03WFY2SWJ0SVA2OFF1Tm5oV1BXVW1NaEszczFwM1dmZWotY2loaFQwUHpiMFZrUjhLT08tR1VaR0lDMGNOVG9Jc0RvM09lSFZxdmRCMXIyNXpZZmw5NDRELUlybU1RQzc2SjdvWERPbFdUX2R5SjhrT3E1Q3FrdUpBc0U?oc=5"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/funding-sugarfit-17m-bertelsmann-india-investments"
-        },
-        {
-          "name": "Indian Startup Times",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMTRjZ2hCT09abXhZY0tEak5wU0xIa2J2RUZMUkxMSFZXN0dYTEg5SE1XeE1KNUFtVUNEMllnYU1pakpTWUl6NFB6UEFYdU5tdFRIZnFlenRFdjQxcFlSYlNUSTNXYVZjZ3JKZmNSQW9NcjkzdS1jamkyemN0cFdzQ2FJWmlRUFhXZnBzdEplWndkSUJhZF92TDJGZS1ZczltdWtNdkRzWTdFdUtjMjNJQUlYbWN2cVNSeVVla3RNeGo?oc=5"
-        },
-        {
-          "name": "ET Entrepreneur",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOX3VrTXhwSkhKNDU0VjFPSkFoS2FvNk5HOUhhS1AwS1NJaHRpOXVNZElkUFVSSEZiay1kbXhpeEVYaUFQZEZBQnk3dTc2YzhJeWhWNVpjQXk3a25wUl9CT2o0TWU0aG5fV1pzdkFzYzFmRm14TWZYcEdGMFM0UEFlUFNlOWtvOFd1THlacEh4MGVRbllnb0RlNVI2UXJLSW9RXy0zRTF0SzV6dWkzaG44VURLeGNoMEw1dC1samNyTFFaMEVFN29Ra0MxeGd1cXN3MW9YbEZURnVVTE81RmZsZlJxd9IB6AFBVV95cUxOeUI5WEEtU1FVRF9wRUVsdHBVd2JuWDZhRnZVaGREOEhoV2hGVVVYTTNteTBfLVRGQzhYNmthUU1BaHhSLWVubFJrYWRFTWFHM1BLUnVJUUhPZmsySlgtdVBUQmJEMHVZUWtSNXZJTHhueTBoTEpkeDNnNl9qRTc5LXI4aWw4RmQyQ2tMdEVVN0pqOTdQNTJTX1ROVVJsNzRJYlo5RW9mZjZnOUFyelkxd19SLU9zLTFMQ3djcXo5Q1FidGxQT3ZudjdYNGRjS09LOHpMX0lLR1RFbmlVb2VxdHlHUjU2Y1Vj?oc=5"
-        },
-        {
-          "name": "Siliconindia",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMU5mdXRQcXEwWUdnV1F2OURqU0dnWXc4TXZJVERzcXVfWXdPdkRzRnFjN1BQdjQwRnRyYlY5MG9CQVV5dGd4c2VMVHROZVZpN05ycHB5QzJJS1VZTFprdUVqbUluVDRldmZwT205YldaOHZYNUJBaXgxa1lvRXNNc1hOdjUySWFkSVRzNk5YZFJ5NTRVbmo2M2lJYjQxdDJIT3A1TEw4bnBHMXRHdXZMUlE3T2dJRFhYQXpTQWQzU0Q1LVlRSE9mUGhQSDBSMVM5amlOZ2J3Nm1hQlByNFlGY08xMDJVRE0?oc=5"
-        },
-        {
-          "name": "Tech in Asia",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeGNHWllOS1htVWJnTy1xNkI3Y1lIa1dBOFRFOWRKN2FvNTYwVmg1Tm1fdFB4TVBHc1ItWGRpeUxxa24zdEYxeUJORTRwVUg1elBWQVZLX1gtZVpHczlRbnZaYWc2a0tLeXBjVnpQMzBSemYtZURnWXh1WnpVSjlMRnJiQVZNaHZiS2hjNkdvYWwwMjUzWTBERUdRUzE?oc=5"
-        }
-      ],
-      "check": false,
-      "added": "2026-12-19"
-    },
-    {
-      "id": "wealthq-2026-12-18",
-      "date": "2026-12-18",
-      "startup": "WealthQ",
-      "website": "",
-      "sector": "Financial Services",
-      "industry": "AI-powered wealthtech platform",
-      "stage": "Seed",
-      "amount": "Rs 22 Cr",
-      "amount_inr_cr": 22.0,
-      "investors": [
-        "Chiratae Ventures",
-        "Zeropearl VC"
-      ],
-      "lead_investor": "Chiratae Ventures",
-      "founders": "",
-      "valuation": "",
-      "country": "India",
-      "region": "india",
-      "source": "Entrackr",
-      "source_url": "https://entrackr.com/exclusive/exclusive-wealthq-raises-rs-22-cr-in-seed-round-led-by-chiratae-ventures-12921429",
-      "sources": [
-        {
-          "name": "Entrackr",
-          "url": "https://entrackr.com/exclusive/exclusive-wealthq-raises-rs-22-cr-in-seed-round-led-by-chiratae-ventures-12921429"
-        },
-        {
-          "name": "Entrackr",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYzd2eFJhX3ZneEsxVWNjckkxaHlTWFhpZWFsVW9kLWhjSWlpRFdOeTV6VE9xekF2Z1BBZXFCM1F5N0d1dG54Rjg2ek9obEpGdmZEQXl1WGFRRC1ES19kbFBOc29rOWJKMGlkZERUOTd6MThzSXpzRkdfU0kxRl9VbFJOZmdULUdMRkFlODZRRVBXc0NZdzR2RW1MNkc3bEJobWNScnE2aWlINXF6OXhHUi1B0gGyAUFVX3lxTE1jN3Z4UmFfdmd4SzFVY2NySTFoeVNYWGllYWxVb2QtaGNJaWlEV055NXpUT3F6QXZnUEFlcUIzUXk3R3V0bnhGODZ6T2hsSkZ2ZkRBeXVYYVFELURLX2RsUE5zb2s5YkowaWRkRFQ5N3oxOHNJenNGR19TSTFGX1VsUk5mZ1QtR0xGQWU4NlFFUFdzQ1l3NHZFbUw2RzdsQmhtY1JycTZpaUg1cXo5eEdSLUE?oc=5"
-        },
-        {
-          "name": "Bharat Fast",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ3FIeGNYZkhScjVnbDRSLTRQZHYxZEluUnVXZUJ6U2xrSW1jZEtFQV9iR3prUjJjM1NMWmthNWl0TW9Vc2lHay1mZmhzbkRZVTNjdUg0UU5SVndBdFB4eWhucG5WM0VxM0sydnRxaXNGSzQ3R1JvV1Uzc1cxNVJJd3FycVQ3SlZIdDRac09IUXZhTFdUeHM0?oc=5"
-        },
-        {
-          "name": "Venture Intelligence News",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPODFEcUhneEV0c2N0QWVWZnBDaVQ5RV9NZlNuUEl5S05TTTM3TktxVkE1WndwQUNiYzl5TFFpdDRPTGpYbGw4eVVvV0g2M3pkMVlGY09qWkFCVnRrdGFOUWt2R1FMR0FPNFR3dnpzV20xU25Oa0hGX2hRWGRXYUFhS1poUGg4YUMxT1JhYUlBTElzZGtVOTJsNDdQNU9kVmpNamRxYVd0T1h2TGtsXzRwMWdWVHdMLXNJLTFJ?oc=5"
-        }
-      ],
-      "check": false,
-      "added": "2026-12-19"
     }
   ]
 }
