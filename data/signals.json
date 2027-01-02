@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "1096bd3ff8d9",
+      "date": "2027-01-01",
+      "published": "2027-01-01T10:42:53+00:00",
+      "title": "IIT Bombay plans a 10,000 sq ft startup hub in Navi Mumbai",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZzdJUWlFclU3R0Y5RmFjTkhvSWg4c3RtSHJoM1B1Y1pUQkFoVGRyd2pwcW9sQnRVRzFBVkVJaW1nZk1LSEtiRFUtb0hmcTV0Qk9jbnRyd3pnZWlnSV9RdkpUeTl6WUVwdXlhdGNqQzRZZGdlTm03azNkc1NRNDgxemRGc1BfclpzQzEzcEFWZnRzdU1UcjktMDFld2ZwWnc?oc=5",
+      "source": "SINE IIT Bombay",
+      "publisher": "NYOOOZ",
+      "region": "india",
+      "sectors": [],
+      "kind": "incubator"
+    },
+    {
       "id": "89f34e023a9b",
       "date": "2026-12-31",
       "published": "2026-12-31T10:11:22+00:00",
@@ -611,44 +623,6 @@
       "region": "india",
       "sectors": [],
       "kind": "incubator"
-    },
-    {
-      "id": "310c2189d798",
-      "date": "2026-12-19",
-      "published": "2026-12-19T16:43:34+00:00",
-      "title": "Venture Center marks 20th Foundation Day with Milestone Lectures and Startup Awards",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcDd2OFEwbW1BSTlYRzIxSzFORms1VjZETGpJWjUyYy05NkVwWDhmZ1ppTFZiRkxhdU9CMDlPcTBiRTdDeVFCVGZJa2N4MDN6ME8xM1cyWHJYbjZuaEpxU0VnY0VVOEFMck1jN3lObTFiMFhGMkNuUkcwUk1LWTVtUVFJZmZuNzgzWU1ZclFwX1lINTZJREt0VUxtaHd0NVM3MUtJMjB1bXJCWk5vLVlYaGhBMzR6alBEdnEyeFdhZ0ZZUDN4UEVlRnJtQWRIQjlJ?oc=5",
-      "source": "Venture Center Pune",
-      "publisher": "BioSpectrum India",
-      "region": "india",
-      "sectors": [],
-      "kind": "incubator"
-    },
-    {
-      "id": "7fe9ef23e93e",
-      "date": "2026-12-19",
-      "published": "2026-12-19T15:46:29+00:00",
-      "title": "How Venture Center Helped Prof Julia A Kornfield Build a Medical Technology Startup in Pune",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9PLTh1RjdENThIT19CZFJXbmIyZHh0dWVrY0JZUDV6R2hNNFZ1bUd1YUVLWEJHVEpNWjJtVTdGWkR0OXlqbF9JMHdxZkJDTVJZcmk1aF9hZHpJbDdpb1RETlIwam9XcGFUR2Ezc3U4cXRLNHc1b3hyckV3?oc=5",
-      "source": "Venture Center Pune",
-      "publisher": "Sahyadri Startups",
-      "region": "india",
-      "sectors": [
-        "Healthcare"
-      ],
-      "kind": "incubator"
-    },
-    {
-      "id": "732496f6f736",
-      "date": "2026-12-19",
-      "published": "2026-12-18T21:45:00+00:00",
-      "title": "Blume Ventures Completes Final Close of Fifth Flagship Fund at Rs 2,400 Crore ($260 Million) With Backing From India’s RDI Fund",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNSmxJb0N1Tl9vcVQ3bmdzOVdnRDFCMkxzcExlLUZJX3dLQ1g1MzQySzBhbG9EZU9CRXFtWFpoTFZsaHRkamZWRVlfOHl5aEtldzh1V1dTS0lHR3dHdEdaWjJEMkUydzdXd0YwWG5iMHkzMHJ3QlVIVDdRaHlSd2JNbXRwTHdjOVlSNUVvbUs1QktVQUpfd3dkQUw2eU5GTl93T3RFUzJBbzdSZWFqTER5REVwMk11eVBsLXI4ZXh3Vk1wd0J3X2dOdldZNmNfaWhrT3prR1M4UDBiLUI1Yk0zSjFlVFVxTkpLbUQ5QU1hcHN3Zw?oc=5",
-      "source": "RDI Fund",
-      "publisher": "HedgeCo.Net",
-      "region": "india",
-      "sectors": [],
-      "kind": "grant"
     }
   ]
 }
